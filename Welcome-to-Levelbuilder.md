@@ -198,4 +198,22 @@ Sprite Lab and its block and function editors have cross-tab copy and paste, mea
 **NOTE:** This refers to the functions **ID** , not its name.
 ***
 
-***
+## Directory of Docs
+
+### Processes
+These are different supplemental and curricular materials created in levelbuilder that require extra steps to make.
+
+**_General Processes_**
+* Making and Using Templates [link]
+* How To: Make a Predict Level [link]
+
+**_Used in CSP and CSD_**
+* Making and Using Exemplars [link]
+
+**_Used in CSF_**
+* Making an Authored Hint [link]
+
+**_Game Lab Only_**
+* Adding Preloaded Animations in Game Lab [link]
+
+_**More to Come!**_
