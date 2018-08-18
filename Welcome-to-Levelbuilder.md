@@ -205,7 +205,7 @@ These are different supplemental and curricular materials created in levelbuilde
 
 **_General Processes_**
 * Making and Using Templates [link]
-* How To: Make a Predict Level [link]
+* How To: Make a Predict Level [[link]](https://github.com/code-dot-org/code-dot-org/wiki/Making-a-Predict-Level)
 
 **_Used in CSP and CSD_**
 * Making and Using Exemplars [link]
