@@ -208,7 +208,7 @@ These are different supplemental and curricular materials created in levelbuilde
 * How To: Make a Predict Level [[link]](https://github.com/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Making-a-Predict-Level)
 
 **_Used in CSP and CSD_**
-* Making and Using Exemplars [link]
+* Making and Using Exemplars [[link]](https://github.com/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Making-and-Using-Exemplars)
 
 **_Used in CSF_**
 * Making an Authored Hint [link]
