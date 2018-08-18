@@ -214,6 +214,6 @@ These are different supplemental and curricular materials created in levelbuilde
 * Making an Authored Hint [link]
 
 **_Game Lab Only_**
-* Adding Preloaded Animations in Game Lab [link]
+* Adding Preloaded Animations in Game Lab [[link]](https://github.com/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Adding-Preloaded-Animations-to-a-Level-in-Game-Lab)
 
 _**More to Come!**_
