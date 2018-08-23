@@ -7,7 +7,7 @@ Levelbuilder is the content creation tool used to create levels, examples, and c
 To use all of the features of Levelbuilder, you need an account with permissions.
 
 - Go to [https://levelbuilder-studio.code.org](https://levelbuilder-studio.code.org) and make a new code studio account, just like you would on the main site.
-- Ask an engineer to give your account levelbuilding permissions.
+- Ask an engineer for levelbuilding permissions. You'll need them on your levelbuilder account so you can edit levels, and you'll need them on your code studio account you can be redirected to levelbuilder on production.
 
 ## From Levelbuilder to Production
 
