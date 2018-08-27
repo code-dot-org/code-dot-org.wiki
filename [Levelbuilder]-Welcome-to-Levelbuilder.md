@@ -118,7 +118,7 @@ Learn more about the script editor here: [link]
 
 /courses
 
-**Note:** While this URL works, it will redirect you to
+**Note:** While this URL works, it will redirect you to the code studio site
 
 **Create a New Course:**
 
