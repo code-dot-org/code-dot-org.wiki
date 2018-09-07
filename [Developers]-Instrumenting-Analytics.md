@@ -45,21 +45,21 @@ If you create metrics for CloudWatch, you'll probably want to add them to one of
 
 [CloudWatch]: https://aws.amazon.com/cloudwatch/
 [cloudwatch-ruby-docs]: http://docs.aws.amazon.com/sdkforruby/api/Aws/CloudWatch/Client.html#put_metric_data-instance_method
-[cloudwatch-ruby-example]: ../bin/cron/mysql-metrics#L355
+[cloudwatch-ruby-example]: /code-dot-org/code-dot-org/blob/staging/bin/cron/mysql-metrics#L355
 [Firehose]: https://aws.amazon.com/kinesis/firehose/
 [Google Analytics]: https://analytics.google.com/
 [Google Analytics debugger]: https://chrome.google.com/webstore/detail/google-analytics-debugger/jnkmfdileelhofjcijamephohjechhna
-[ga-js-code]: ../apps/src/util/trackEvent.js
+[ga-js-code]: /code-dot-org/code-dot-org/blob/staging/apps/src/util/trackEvent.js
 [ga-js-docs]: https://developers.google.com/analytics/devguides/collection/gajs/eventTrackerGuide
-[ga-js-example]: ../apps/src/util/experiments.js#L54
+[ga-js-example]: /code-dot-org/code-dot-org/blob/staging/apps/src/util/experiments.js#L54
 [New Relic]: https://newrelic.com/
 [new-relic-events-vs-metrics]: https://discuss.newrelic.com/t/what-is-the-difference-between-custom-metrics-and-custom-events/907
 [`NewRelic::Agent.record_custom_event`]: http://www.rubydoc.info/github/newrelic/rpm/NewRelic/Agent:record_custom_event
 [`NewRelic::Agent.record_metric`]: http://www.rubydoc.info/github/newrelic/rpm/NewRelic/Agent:record_metric
-[new-relic-ruby-example]: https://github.com/code-dot-org/code-dot-org/blob/d2a7bb5cf19271cbc4d147d79b64302f884e48eb/shared/middleware/files_api.rb#L77
-[new-relic-js-docs]: ../apps/src/logToCloud.js#L28
-[new-relic-js-example]: ../apps/src/JavaScriptModeErrorHandler.js#L85
+[new-relic-ruby-example]: /code-dot-org/code-dot-org/blob/d2a7bb5cf19271cbc4d147d79b64302f884e48eb/shared/middleware/files_api.rb#L77
+[new-relic-js-docs]: /code-dot-org/code-dot-org/blob/staging/apps/src/logToCloud.js#L28
+[new-relic-js-example]: /code-dot-org/code-dot-org/blob/staging/apps/src/JavaScriptModeErrorHandler.js#L85
 [Redshift]: https://aws.amazon.com/redshift/
-[redshift-ruby-docs]: ../lib/cdo/firehose.rb
-[redshift-ruby-example]: ../dashboard/app/controllers/api/v1/users_controller.rb#L25
-[redshift-js-docs]: ../apps/src/lib/util/firehose.js
+[redshift-ruby-docs]: /code-dot-org/code-dot-org/blob/staging/lib/cdo/firehose.rb
+[redshift-ruby-example]: /code-dot-org/code-dot-org/blob/staging/dashboard/app/controllers/api/v1/users_controller.rb#L25
+[redshift-js-docs]: /code-dot-org/code-dot-org/blob/staging/apps/src/lib/util/firehose.js
