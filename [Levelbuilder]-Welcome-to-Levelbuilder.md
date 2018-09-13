@@ -216,4 +216,7 @@ These are different supplemental and curricular materials created in levelbuilde
 **_Game Lab Only_**
 * Adding Preloaded Animations in Game Lab [[link]](https://github.com/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Adding-Preloaded-Animations-to-a-Level-in-Game-Lab)
 
+**_App Lab Only_**
+* https://github.com/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Adding-Preloaded-Design-Elements-in-App-Lab
+
 _**More to Come!**_
