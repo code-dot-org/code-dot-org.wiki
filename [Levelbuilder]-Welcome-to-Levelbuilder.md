@@ -222,4 +222,7 @@ These are different supplemental and curricular materials created in levelbuilde
 **_App Lab Only_**
 * Adding Preloaded Design Elements in App Lab [[link]](https://github.com/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Adding-Preloaded-Design-Elements-in-App-Lab)
 
+### Editors
+* The Script Editor [[link]](https://github.com/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-The-Script-Editor)
+
 _**More to Come!**_
