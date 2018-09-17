@@ -203,6 +203,8 @@ Sprite Lab and its block and function editors have cross-tab copy and paste, mea
 ### General
 * Scripts: Creation and Publishing [[link]](https://github.com/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Scripts:-Creation-and-Publishing)
 
+* Inside the Admin Box [[link]](https://github.com/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Inside-the-Admin-Box)
+
 ### Processes
 These are different supplemental and curricular materials created in levelbuilder that require extra steps to make.
 
