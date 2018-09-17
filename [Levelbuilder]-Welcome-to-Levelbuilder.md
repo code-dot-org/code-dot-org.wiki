@@ -211,6 +211,7 @@ These are different supplemental and curricular materials created in levelbuilde
 **_General Processes_**
 * Making and Using Templates [[link]](https://github.com/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Making-and-Using-Templates)
 * How To: Make a Predict Level [[link]](https://github.com/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Making-a-Predict-Level)
+* Creating a Callout [[link]](https://github.com/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Creating-a-Callout)
 
 **_Used in CSP and CSD_**
 * Making and Using Exemplars [[link]](https://github.com/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Making-and-Using-Exemplars)
