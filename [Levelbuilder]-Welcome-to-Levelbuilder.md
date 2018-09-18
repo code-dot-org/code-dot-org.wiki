@@ -228,4 +228,6 @@ These are different supplemental and curricular materials created in levelbuilde
 ### Editors
 * The Script Editor [[link]](https://github.com/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-The-Script-Editor)
 
+### Blockly
+* Navigating the Blockly Workspace [[link]](https://github.com/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Navigating-the-Blockly-Workspace-Editors)
 _**More to Come!**_
