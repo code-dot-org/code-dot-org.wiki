@@ -1,2 +1,2 @@
 - [[HTTP request lifecycle]]
-- [Instrumenting Analytics](/code-dot-org/code-dot-org/wiki/%5BDevelopers%5D-Instrumenting-Analytics)
+- [[Instrumenting Analytics]]
