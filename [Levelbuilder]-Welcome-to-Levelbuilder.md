@@ -20,7 +20,7 @@ To see what the status of levelbuilder currently is, check out the #levelbuilder
 ## Courses and Levels
 
 
-Levelbuilder supports all level types seen on the Code Studio platform.
+Levelbuilder supports all level types seen on the Code Studio platform. **Find an example for one of these? Link it!**
 
 |  **Blockly** | **DSL-Defined**  | **Advanced Apps**  | **Content** | **Algebra**  |
 |---|---|---|---|---|
