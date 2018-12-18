@@ -25,7 +25,7 @@ Levelbuilder supports all level types seen on the Code Studio platform.
 |  **Blockly** | **DSL-Defined**  | **Advanced Apps**  | **Content** | **Algebra**  |
 |---|---|---|---|---|
 | *Levels used in CSF*| *Domain Specific Language*|  *Levels used in CSD and CSP* |  --------|*Levels used in CS in A*  |
-| Maze  | Multi  |  App Lab |  Standalone-Video | Calc|
+| Maze  | Multi (select one, choose 2) |  App Lab |  Standalone-Video | Calc|
 | Collector  | Match  |  Free-Response | Unplugged  |  Eval |
 | Bee  | Evaluation Multi | External Link  |   |   |
 | Farmer  |Text Match  | Game Lab   |   |   |
