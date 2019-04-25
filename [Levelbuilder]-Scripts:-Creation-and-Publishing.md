@@ -60,31 +60,31 @@ Under "Stages and Levels" you will see a giant text box.  This is where you defi
 
 Using this example:
 ```
-stage 'Programming in Artist', flex\_category: 'csf\_e\_1'
+stage 'Programming in Artist', flex_category: 'csf_e_1'
 
-level 'courseC\_video\_artist\_2018'
+level 'courseC_video_artist_2018'
 
-level 'courseC\_artist\_prog1\_2018'
+level 'courseC_artist_prog1_2018'
 
-level 'courseC\_artist\_prog2\_2018'
+level 'courseC_artist_prog2_2018'
 
-level 'courseC\_artist\_prog3\_2018'
+level 'courseC_artist_prog3_2018'
 
-level 'courseC\_artist\_prog4\_2018'
+level 'courseC_artist_prog4_2018'
 
-level 'courseC\_artist\_prog5\_2018'
+level 'courseC_artist_prog5_2018'
 
-level 'courseC\_artist\_prog6\_2018'
+level 'courseC_artist_prog6_2018'
 
-level 'courseC\_artist\_prog7\_2018', challenge: true
+level 'courseC_artist_prog7_2018', challenge: true
 
-level 'courseC\_artist\_prog8\_2018'
+level 'courseC_artist_prog8_2018'
 
-level 'courseC\_artist\_prog6\_predict1\_2018'
+level 'courseC_artist_prog6_predict1_2018'
 
-bonus 'courseC\_artist\_prog\_challenge1\_2018'
+bonus 'courseC_artist_prog_challenge1_2018'
 
-bonus 'courseC\_artist\_prog\_challenge2a\_2018'
+bonus 'courseC_artist_prog_challenge2a_2018'
 ```
 
 
