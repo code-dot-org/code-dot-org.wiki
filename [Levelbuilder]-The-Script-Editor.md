@@ -46,7 +46,7 @@ This doc is to help guide you through the many options of the script editor. To 
 
 **Type:** Textarea
 
-**Description:** Stage descriptions are pulled from curriculum builder. In practice, these descriptions aren&#39;t used in the K-5 curriculum.
+**Description:** Stage descriptions are pulled from curriculum builder. In practice, these descriptions aren't used in the K-5 curriculum.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -92,7 +92,7 @@ This doc is to help guide you through the many options of the script editor. To 
 > ![image](https://user-images.githubusercontent.com/14324873/45636617-0f868880-ba5d-11e8-93d0-09624bf7b1e7.png)
 
 **Detail View:**
-> ![image](https://user-images.githubusercontent.com/14324873/45636659-27f6a300-ba5d-11e8-9d92-2e02c7948b70.png) 
+> ![image](https://user-images.githubusercontent.com/14324873/45636659-27f6a300-ba5d-11e8-9d92-2e02c7948b70.png)
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -124,7 +124,7 @@ This doc is to help guide you through the many options of the script editor. To 
 
 **Type:** Textbox
 
-**Description:** URL  to find lesson plans if they&#39;re not in the default place.
+**Description:** URL  to find lesson plans if they're not in the default place.
 
 **Example URL:** [https://curriculum.code.org/{LOCALE}/csf-18/coursea/{LESSON](https://curriculum.code.org/%7BLOCALE%7D/csf-18/coursea/%7BLESSON)}
 
@@ -152,7 +152,7 @@ This doc is to help guide you through the many options of the script editor. To 
 
 **Type:** Checkbox
 
-**Description** : Checking this box shows the generic bubble legend that does not include  CSF-specific marks like variants of the &#39;completed&#39; bubble.
+**Description** : Checking this box shows the generic bubble legend that does not include  CSF-specific marks like variants of the 'completed' bubble.
 
 * Checked:
 > ![image](https://user-images.githubusercontent.com/14324873/44798927-97b4f480-ab67-11e8-8af1-1aae5d2b17c8.png)
@@ -173,7 +173,7 @@ This doc is to help guide you through the many options of the script editor. To 
 
 **Type:** Multi-Select Dropdown
 
-**Description:** The options to populate the &quot;Start a new project&quot; section. You can choose up to 4 project types.
+**Description:** The options to populate the "Start a new project" section. You can choose up to 4 project types.
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 **Supported Locales**
@@ -184,7 +184,7 @@ This doc is to help guide you through the many options of the script editor. To 
 
 ## Teacher Resources
 
-These are the resources you&#39;d like to have show up in the course overview page. Fill in each resource you want with the appropriate link. Example: If you want Lesson Plans for Course A, add in the link for [https://curriculum.code.org/csf-18/coursea/](https://curriculum.code.org/csf-18/coursea/).
+These are the resources you'd like to have show up in the course overview page. Fill in each resource you want with the appropriate link. Example: If you want Lesson Plans for Course A, add in the link for [https://curriculum.code.org/csf-18/coursea/](https://curriculum.code.org/csf-18/coursea/).
 
 ## Stages and Levels
 

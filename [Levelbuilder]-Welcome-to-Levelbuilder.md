@@ -11,11 +11,11 @@ To use all of the features of Levelbuilder, you need an account with permissions
 
 ## From Levelbuilder to Production
 
-When you create content or make a change in levelbuilder, it won&#39;t be available on studio.code.org until it&#39;s scooped into staging and pushed into production.
+When you create content or make a change in levelbuilder, it won't be available on studio.code.org until it's scooped into staging and pushed into production.
 
-When content from Levelbuilder gets &quot;scooped&quot;, all changes from levelbuilder are committed to GitHub, and are merged with the code-dot-org staging branch. After staging goes through testing, it&#39;s pushed into production.
+When content from Levelbuilder gets "scooped", all changes from levelbuilder are committed to GitHub, and are merged with the code-dot-org staging branch. After staging goes through testing, it's pushed into production.
 
-To see what the status of levelbuilder currently is, check out the #levelbuilder channel in Slack. If your content was scooped, you&#39;ll see it after staging gets pushed to production.
+To see what the status of levelbuilder currently is, check out the #levelbuilder channel in Slack. If your content was scooped, you'll see it after staging gets pushed to production.
 
 ## Courses and Levels
 
@@ -47,9 +47,9 @@ Levelbuilder supports all level types seen on the Code Studio platform. **Find a
 
 - The stages are grouped together to compose courses, like Course A from CS Fundamentals.
 
-- The table below shows how these terms translate over to Curriculum Builder   
-   
-   
+- The table below shows how these terms translate over to Curriculum Builder
+
+
 
 ### Levelbuilder to Curriculum Builder Language Map
 
