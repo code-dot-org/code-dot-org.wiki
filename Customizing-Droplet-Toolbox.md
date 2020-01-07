@@ -30,6 +30,6 @@ For example in Gamelab you could move stopSound to the World Category:
 }
 ```
 
-Another use of this is if you want to all a bunch of blocks of different categories all show up together with no categories. Then for every block you would leave the category name blank. (Example Level)[https://levelbuilder-studio.code.org/levels/4530]
+Another use of this is if you want to all a bunch of blocks of different categories all show up together with no categories. Then for every block you would leave the category name blank. [Example Level](https://levelbuilder-studio.code.org/levels/4530).
 
 
