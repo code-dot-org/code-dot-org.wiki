@@ -2,7 +2,7 @@
 - [Inside the Admin Box](/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Inside-the-Admin-Box)
 - [Scripts: Creation and Publishing](/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Scripts:-Creation-and-Publishing)
 - [The Script Editor](/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-The-Script-Editor)
-- [The Course Editor](/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-The-Course-Editor)
+- [Courses](https://github.com/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Courses)
 - [Navigating the Blockly Workspace Editors](/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Navigating-the-Blockly-Workspace-Editors)
 - [Creating a Callout](/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Creating-a-Callout)
 - [Making a Predict Level](/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Making-a-Predict-Level)
