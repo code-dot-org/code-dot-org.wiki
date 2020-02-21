@@ -26,6 +26,10 @@ After you create your course, you'll be taken to a url like https://levelbuilder
 
 The scripts are sorted by the name which appears in the URL, so you might be able to find the scripts you are looking for by typing `csp1` or `csd1` while the dropdown is open.
 
+## Restricting access
+
+By default, a course is accessible to anyone who has the URL to it. To further restrict access, set the "pilot experiment" field (lower case letters, numbers, and dashes only please). If this is set, only classrooms whose teacher is in the experiment will be able to access or assign the course.
+
 ## Publishing your course
 
-When your script is ready to go live, ask an engineer to add it to the list of full courses in github: https://github.com/code-dot-org/code-dot-org/blob/a7df002095b13edc819bce3eee100d8d15078a49/lib/cdo/script_constants.rb#L22-L29
+When your course is ready to go live, ask an engineer to add it to the list of full courses in github: https://github.com/code-dot-org/code-dot-org/blob/a7df002095b13edc819bce3eee100d8d15078a49/lib/cdo/script_constants.rb#L22-L29 This will make the course appear in the Assignment Selector dropdown in the Edit Section Form. If the course was in a pilot experiment, you'll need to remove that too.
