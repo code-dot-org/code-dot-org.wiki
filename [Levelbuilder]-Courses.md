@@ -28,7 +28,7 @@ The scripts are sorted by the name which appears in the URL, so you might be abl
 
 ## Restricting access
 
-By default, a course is accessible to anyone who has the URL to it. To further restrict access, set the "pilot experiment" field (lower case letters, numbers, and dashes only please). If this is set, only classrooms whose teacher is in the experiment will be able to access or assign the course.
+By default, a course is accessible to anyone who has the URL to it. To further restrict access, set the "pilot experiment" field (lower case letters and dashes only please). If this is set, only classrooms whose teacher is in the experiment will be able to access or assign the course.
 
 ## Publishing your course
 
