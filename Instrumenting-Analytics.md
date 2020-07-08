@@ -63,5 +63,5 @@ We've also sent metrics to these places in the past:
 [new-relic-js-example]: /code-dot-org/code-dot-org/blob/staging/apps/src/JavaScriptModeErrorHandler.js#L85
 [Redshift]: https://aws.amazon.com/redshift/
 [redshift-ruby-docs]: /code-dot-org/code-dot-org/blob/staging/lib/cdo/firehose.rb
-[redshift-ruby-example]: /code-dot-org/code-dot-org/blob/staging/dashboard/app/controllers/api/v1/users_controller.rb#L25
+[redshift-ruby-example]: /code-dot-org/code-dot-org/blob/staging/dashboard/app/controllers/api/v1/schools_controller.rb#L33
 [redshift-js-docs]: /code-dot-org/code-dot-org/blob/staging/apps/src/lib/util/firehose.js
