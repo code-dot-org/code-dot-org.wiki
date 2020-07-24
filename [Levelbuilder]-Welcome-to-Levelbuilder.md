@@ -54,7 +54,7 @@ Levelbuilder supports all level types seen on the Code Studio platform. **Find a
 ### Levelbuilder to Curriculum Builder Language Map
 
 
-| **Name in Levelbuilder** | Course | Script | Stage | Level |
+| **Name in Levelbuilder** | Course | Script | Lesson/Stage | Level |
 | --- | ---| ---| ---| ---|
 | **Name in Curriculum Builder** | Curriculum | Unit | Lesson | N/A |
 
