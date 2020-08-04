@@ -22,3 +22,5 @@ You can also update video content manually with the following steps:
    1. Select the uploaded video by clicking the checkbox next to it
    2. Open the "More" menu
    3. Click "Make public"
+7. Your video is now available on videos.code.org at a URL matching its folder and name.
+   For example, if you uploaded `example.mp4` to the `plp` folder, your video URL is `https://videos.code.org/plp/example.mp4`
