@@ -6,7 +6,7 @@
 - **SurveyJS**: Survey configuration system we built Foorm on top of.
 # Getting Started
 If you are writing a new survey, the best way to get started is to use the [SurveyJS creator](https://surveyjs.io/create-survey). The creator has a drag-and-drop interface for adding new survey questions and will generate the configuration for you automatically. 
-# Survey Creation Guidelines
+## Survey Creation Guidelines
 - **Questions need a `name` and a `title`.** `name` is the key we will use throughout survey processing, and should be all lowercase with underscores to separate words (ex. `sample_question_name`). `title` is what the user will see.
 - **Answers need a `value` and a `text`.** For multiple choice questions (checkbox, radiogroup, matrix), give choices both a `value` and `text`. `value` is the key (similar to `name` for a question), and `text` is what the user sees. You can use the “Fast Entry” option on the surveyjs creator to make adding both easier--you write the options there as `value|text`. See this section at the bottom for how to set up answers for a matrix question in the "Fast Entry" option.
 - **Adding an “Other” answer.** If you want an "other" option that allows the user to fill in text, use the `Has other item` checkbox--this will add `other` at the end of the list of options. If you want an "other" option that does not fill in text, do not give it the value of `other`; this will confuse surveyjs.
@@ -16,7 +16,7 @@ If you are writing a new survey, the best way to get started is to use the [Surv
 
 Once you have the questions you want, go over to the “JSON Editor” tab in the SurveyCreator. Copy the json and go to the Foorm Editor to get a preview of what it will look like on our site!
 
-# Using the Foorm Editor
+## Using the Foorm Editor
 The Foorm Editor is located [here](https://levelbuilder-studio.code.org/foorm/editor). You need an account on levelbuilder with levelbuilder permissions. Talk to an engineer if you don’t have an account set up yet.
 
 On opening the editor, either click “Load Form” and select a form, or “New Form” if creating a new form. You will then see a json editor and preview panel. Any changes you make to the json will be visible in the preview within a second. If you don’t want to see changes as you write, you can turn off the live preview with the toggle at the top of the page.
