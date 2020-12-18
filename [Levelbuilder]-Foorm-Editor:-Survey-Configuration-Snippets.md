@@ -38,8 +38,6 @@ The curly braces surround the entire object. The `title` key is a property for t
 # Useful survey snippets
 Here are a few snippets that may be useful to copy and paste when creating or converting a survey.
 
-![image of 1-7 scale options](https://user-images.githubusercontent.com/33666587/102643849-bcf11680-4114-11eb-93a4-fc3e35d48f63.png)
-
 ## Set up values 1-7 on for a matrix question
 In the [survey creator](https://surveyjs.io/create-survey) you can use the `Fast Entry` section on a matrix question and copy/paste the following:
 ```
@@ -54,6 +52,8 @@ In the [survey creator](https://surveyjs.io/create-survey) you can use the `Fast
 ## Add a header describing a matrix question 
 
 If you want to have a header for a matrix question that looks like the following:
+
+![image of 1-7 scale options](https://user-images.githubusercontent.com/33666587/102643849-bcf11680-4114-11eb-93a4-fc3e35d48f63.png)
 
 Copy/paste the HTML below into a HTML element in SurveyJS (with updated text that you want under each set of numbers):
 
