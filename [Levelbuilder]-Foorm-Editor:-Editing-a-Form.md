@@ -22,4 +22,3 @@ When you are ready to save a form, click the `save` button at the bottom of the 
 
 If you are working on a new form, you will need to name the form before saving. A form name has two components: a category and a name. The categories we allow are 'surveys/pd' (professional development) and 'surveys/teacher' (teacher-specific surveys). If you need a new category, reach out to engineering. The name component must be all lower case, with words separated by `_`. After you select the category and name you can save the form. After saving you will see the new form name at the top of the page, which will be the category combined with the form name.
 
-
