@@ -35,7 +35,7 @@ JSON stands for “Javascript Object Notation”. It is a way to structure data-
 ```
 The curly braces surround the entire object. The `title` key is a property for the entire form, so it is inside the first set of curly braces. The value for `pages` is a list (indicated by `[ ]` at the start and end) of pages, which are themselves objects. Each key/value pair in a list or object is separated by a `,`. 
 
-# Useful survey snippets
+# Useful Survey Snippets
 Here are a few snippets that may be useful to copy and paste when creating or converting a survey.
 
 ## Set up values 1-7 on for a matrix question
