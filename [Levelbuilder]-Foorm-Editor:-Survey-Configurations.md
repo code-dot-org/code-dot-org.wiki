@@ -38,7 +38,7 @@ The curly braces surround the entire object. The `title` key is a property for t
 # Basics of Variables
 To use a variable within a survey, write it in curly braces; for example, `{workshop_course}`. We have some specific [variables](#variables) already set up for our professional development surveys. If you need a new variable for a PD survey or are working on a different survey type, reach out to engineering with your variable needs. 
 
-# Configurations Specific to Professional Development Surveys
+# Professional Development Specific Configurations
  
 ## Variables
 The below variables are available to all pd surveys.
