@@ -35,6 +35,48 @@ JSON stands for “Javascript Object Notation”. It is a way to structure data-
 ```
 The curly braces surround the entire object. The `title` key is a property for the entire form, so it is inside the first set of curly braces. The value for `pages` is a list (indicated by `[ ]` at the start and end) of pages, which are themselves objects. Each key/value pair in a list or object is separated by a `,`. 
 
+# Basics of Variables
+To use a variable within a survey, write it in curly braces; for example, `{workshop_course}`. We have some specific [variables](#variables) already set up for our professional development surveys. If you need a new variable for a PD survey or are working on a different survey type, reach out to engineering with your variable needs. 
+
+# Configurations Specific to Professional Development Surveys
+ 
+## Variables
+The below variables are available to all pd surveys.
+
+- `workshop_course` (e.g. “CS Principles”)
+- `workshop_subject` (e.g. “5-day Summer”)
+- `regional_partner_name`
+- `is_virtual` (boolean)
+- `num_facilitators` (integer, number of facilitators for this workshop)
+- `day` (integer, 0 if a pre-survey, >= 1 if a daily survey, null if a post-survey)
+- `is_friday_intitute` (boolean)
+- `facilitators`: list of objects in format [{facilitator_id: 123, facilitator_name: ‘Alice’, facilitator_position: 1},...]. These can be accessed as ‘panel.facilitator_name’ as described in the Per-Facilitator Questions section.
+- `workshop_agenda`: Added for Academic Year Workshops, this could be empty or a value such as module1, module1, in_person, etc.
+
+
+## Rollup Questions
+There are 3 matrix questions that we show as “rollups” on the workshop dashboard. These are the only questions that have prescribed keys, so that we can combine questions across multiple surveys. We only combine questions for the same course (ex. CS Fundamentals). These questions only show up on post-surveys. The easiest way to ensure the questions match is to copy them over from an existing survey for the course you are adding a survey for, then make any required changes. 
+
+The three questions to look for are (samples from the csd/csp summer workshop post-survey):
+
+### Overall Success (`overall_success`)
+![overall success matrix image](https://user-images.githubusercontent.com/33666587/102649416-f67a4f80-411d-11eb-838d-f6bd7fe2e4d2.png)
+
+### Teacher Engagement (`teacher_engagement`)
+![teacher engagement matrix image](https://user-images.githubusercontent.com/33666587/102649414-f67a4f80-411d-11eb-9262-ad279574c67b.png)
+
+### Facilitator Effectiveness (`facilitator_effectiveness`)
+Note: this is a per-facilitator question, see [Per-Facilitator Questions](#per-facilitator-questions) for more details.
+
+![facilitator effectiveness matrix image](https://user-images.githubusercontent.com/33666587/102649412-f5e1b900-411d-11eb-836f-548444d96cc8.png)
+
+## Per-Facilitator Questions
+Many of our surveys ask the same set of questions for each facilitator of the workshop. We implement these sorts of questions as a panel in SurveyJS. This panel is very similar across workshops/surveys, so the easiest way to set it up is to find an existing survey having a question element with the type ‘paneldynamic’ named ‘facilitators’ and copy it over, then make any changes required. If you use the ‘facilitators’ name for your panel you will get the following variables:
+- panel.facilitator_name
+- panel.facilitator_position
+Where each iteration of the panel will contain a single facilitator’s name and the index of that facilitator (ex. {Alice, 1}, {Bob, 2}).
+
+
 # Useful Survey Snippets
 Here are a few snippets that may be useful to copy and paste when creating or converting a survey.
 
