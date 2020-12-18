@@ -11,7 +11,7 @@ If you are writing a new survey, the best way to get started is to use the [Surv
 - **Answers need a `value` and a `text`.** For multiple choice questions (checkbox, radiogroup, matrix), give choices both a `value` and `text`. `value` is the key (similar to `name` for a question), and `text` is what the user sees. You can use the “Fast Entry” option on the surveyjs creator to make adding both easier--you write the options there as `value|text`. See this section at the bottom for how to set up answers for a matrix question in the "Fast Entry" option.
 - **Adding an “Other” answer.** If you want an "other" option that allows the user to fill in text, use the `Has other item` checkbox--this will add `other` at the end of the list of options. If you want an "other" option that does not fill in text, do not give it the value of `other`; this will confuse surveyjs.
 - **Headings.** If you want a heading in the middle of the page or a block of text, use the `html` question type. We generally use `<h2>` for headings mid-page. Here is some helpful HTML if you want to add a scale describing a set of matrix questions.
-- **Variables.** If you want a variable to be filled in later (ex. the name of a course), surround the variable name with `{}`. See [Variables]((/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5d-Foorm-Editor:-Survey-Configurations#variables) for more details.
+- **Variables.** If you want a variable to be filled in later (ex. the name of a course), surround the variable name with `{}`. See [Variables](/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5d-Foorm-Editor:-Survey-Configurations#basics-of-variables) for more details.
 - For most questions you can make the key (`value` for a multiple choice question, `name` for the question title) whatever makes the most sense, as long as it is lower-case with underscores. There are a few pd-specific exceptions to this, see [Rollup Questions](/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5d-Foorm-Editor:-Survey-Configurations#rollup-questions).
 
 Once you have the questions you want, go over to the “JSON Editor” tab in the SurveyCreator. Copy the json and go to the Foorm Editor to get a preview of what it will look like on our site!
@@ -30,7 +30,7 @@ Our current system lets you write and save forms into our database. If you need 
 
 
 # Beyond Getting Started
-- [JSON Basics](/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5d-Foorm-Editor:-Survey-Configurations)
+- [JSON Basics](/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5d-Foorm-Editor:-Survey-Configurations#json-basics)
 - [Useful Survey Snippets](/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5d-Foorm-Editor:-Survey-Configurations#useful-survey-snippets)
 - [Understanding Error Messages](/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5d-Foorm-Editor:-Editing-a-Form#understanding-error-messages)
 - [Published vs Draft Forms](/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5d-Foorm-Editor:-Editing-a-Form#published-vs-draft-forms)
