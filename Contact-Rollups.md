@@ -20,7 +20,6 @@ We take information from across our database and collate it into one entry per e
 | db_Forms_Submitted        | Which forms has this email filled out? (can be many, comma separated) | We have a lot of forms on our site, but some primary sources are:<br>Hour of Code Signups<br>Access Report Submissions at code.org/yourschool<br>Petition at https://code.org/promote<br>Volunteers sign up at https://code.org/volunteer<br>... | Please inquire with whoever edited this wiki page most recently for more detail here if needed |
 | db_Hour_of_Code_Organizer | Which years did this email organize an Hour of Code event (can be many, comma separated) | |2013-2020 |
 | db_Opt_In| Has this email opted in or out of email communication from us? | | Yes/No |
-| opted_out| | | 
 
 ### Fields no longer synced to Pardot in Contact Rollups V2
 
