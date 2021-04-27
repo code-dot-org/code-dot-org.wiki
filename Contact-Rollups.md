@@ -22,7 +22,7 @@ We take information from across our database and collate it into one entry per e
 | db_Opt_In| Has this email opted in or out of email communication from us? | | Yes/No |
 | opted_out| | | 
 
-## Fields no longer synced to Pardot in Contact Rollups V2
+### Fields no longer synced to Pardot in Contact Rollups V2
 
 The second version of contact rollups does not sync all of the fields that were synced by the first version of contact rollups. Those deprecated fields are:
 
