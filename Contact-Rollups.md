@@ -6,7 +6,7 @@ Contact rollups is a daily process that we use to aggregate emails that we've co
 
 We take information from across our database and collate it into one entry per email. The table below provides some information about where we collect information, where it eventually ends up in Pardot, and our order of preference for different data sources.
 
-| Field name in Pardot      | Field description  | Sources (preferred source listed first) | Possible values (if relevant) |
+| Field name in Pardot      | Field description  | Sources (preferred source listed first, if relevant) | Possible values (if relevant) |
 | -----------               | ---------   | ------  | -------         |
 | db_City                   | City      | school location > account sign up IP address > form submission IP address |
 | db_Postal_Code            | ZIP code  | school postal code > user postal code > form geo postal code |
