@@ -27,7 +27,7 @@ The second version of contact rollups does not sync all of the fields that were 
 
 * db_Ages_Taught
 * db_District
-* db_District_city
+* db_District_City
 * db_District_State
 * db_Facilitator_Type
 * db_Grades_Taught
