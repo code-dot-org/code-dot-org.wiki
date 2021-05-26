@@ -168,14 +168,14 @@ The syntax for creating a Library Question is the same as what's required for a 
 
 
 
-{`<br>`
+`{`<br>`
   "type": "rating",`<br>`
   "name": "feel_prepared",`<br>`
   "title": "I feel more prepared to teach {workshop_course} than I did at the beginning of the day.",`<br>`
   "rateMax": 7,`<br>`
   "minRateDescription": "Strongly Disagree",`<br>`
   "maxRateDescription": "Strongly Agree"`<br>`
-}`<br>`
+}`<br>``
 
 ## Using Libraries/Library Questions
 Once you've created a Library Question and want to use in a Form, you can reference your Library Question in your Form by doing the following:
