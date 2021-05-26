@@ -74,7 +74,7 @@ Teacher_Engagement
 Facilitator_Effectiveness
 Note: this is a per-facilitator question, see Per-Facilitator Questions for more details.
 
-Per-Facilitator Questions
+### Per-Facilitator Questions
 Many of our surveys ask the same set of questions for each facilitator of the workshop. We implement these sorts of questions as a panel in SurveyJS. This panel is very similar across workshops/surveys, so the easiest way to set it up is to find an existing survey having a question element with the type ‘paneldynamic’ named ‘facilitators’ and copy it over, then make any changes required. If you use the ‘facilitators’ name for your panel you will get the following variables:
 panel.facilitator_name
 panel.facilitator_position
@@ -85,37 +85,37 @@ Our current system lets you write and save forms into our database. If you need 
 ## JSON Basics
 JSON stands for “Javascript Object Notation”. It is a way to structure data--in our case, the configuration of a form. The JSON structure surrounds objects with curly braces: {}, and consists of key/value pairs, where the values can be JSON as well. Here’s a simple survey configuration:
 
-`{
- "title": "A Sample Form",
- "pages": [
-  {
-   "name": "page1",
-   "elements": [
-	{
- 	"type": "checkbox",
- 	"name": "question_1",
- 	"title": "The First Question",
- 	"choices": [
-  	{
-   	"value": "option_1",
-   	"text": "First Option"
-  	},
-  	{
-   	"value": "option_2",
-   	"text": "Second Option"
-  	},
-  	{
-   	"value": "option_3",
-   	"text": "Third Option"
-  	}
- 	]
-	}
-   ],
-   "title": "Page 1",
-   "description": "The first page"
-  }
- ]
-}`
+`{`<br>`
+ "title": "A Sample Form",`<br>`
+ "pages": [`<br>`
+  {`<br>`
+   "name": "page1",`<br>`
+   "elements": [`<br>`
+	{`<br>`
+ 	"type": "checkbox",`<br>`
+ 	"name": "question_1",`<br>`
+ 	"title": "The First Question",`<br>`
+ 	"choices": [`<br>`
+  	{`<br>`
+   	"value": "option_1",`<br>`
+   	"text": "First Option"`<br>`
+  	},`<br>`
+  	{`<br>`
+   	"value": "option_2",`<br>`
+   	"text": "Second Option"`<br>`
+  	},`<br>`
+  	{`<br>`
+   	"value": "option_3",`<br>`
+   	"text": "Third Option"`<br>`
+  	}`<br>`
+ 	]`<br>`
+	}`<br>`
+   ],`<br>`
+   "title": "Page 1",`<br>`
+   "description": "The first page"`<br>`
+  }`<br>`
+ ]`<br>`
+}``<br>`
 
 The curly braces surround the entire object. The “title” key is a property for the entire form, so it is inside the first set of curly braces. The value for “pages” is a list (indicated by [ ] at the start and end) of pages, which are themselves objects. Each key/value pair in a list or object is separated by a ‘,’. 
 Useful survey snippets
@@ -168,14 +168,14 @@ The syntax for creating a Library Question is the same as what's required for a 
 
 
 
-{
-  "type": "rating",
-  "name": "feel_prepared",
-  "title": "I feel more prepared to teach {workshop_course} than I did at the beginning of the day.",
-  "rateMax": 7,
-  "minRateDescription": "Strongly Disagree",
-  "maxRateDescription": "Strongly Agree"
-}
+{`<br>`
+  "type": "rating",`<br>`
+  "name": "feel_prepared",`<br>`
+  "title": "I feel more prepared to teach {workshop_course} than I did at the beginning of the day.",`<br>`
+  "rateMax": 7,`<br>`
+  "minRateDescription": "Strongly Disagree",`<br>`
+  "maxRateDescription": "Strongly Agree"`<br>`
+}`<br>`
 
 ## Using Libraries/Library Questions
 Once you've created a Library Question and want to use in a Form, you can reference your Library Question in your Form by doing the following:
@@ -185,22 +185,22 @@ the type (always "library_item"), as well as
 the identifying information for the Library Question ("library_name", "library_version", and "name"). "name" references the library question name you specified when creating it ("feel_prepared" in the example above)
 
 
-{
-  "published": true,
-  "pages": [
-    {
-      "name": "preamable_page",
-      "elements": [
-        {
-          "type": "library_item",
-          "library_name": "surveys/pd/workshop_elements",
-          "library_version": 0,
-          "name": "feel_prepared"
-        }
-      ]
-    }
-  ]
-}
+{`<br>`
+  "published": true,`<br>`
+  "pages": [`<br>`
+    {`<br>`
+      "name": "preamable_page",`<br>`
+      "elements": [`<br>`
+        {`<br>`
+          "type": "library_item",`<br>`
+          "library_name": "surveys/pd/workshop_elements",`<br>`
+          "library_version": 0,`<br>`
+          "name": "feel_prepared"`<br>`
+        }`<br>`
+      ]`<br>`
+    }`<br>`
+  ]`<br>`
+}`<br>`
 
 Here's what an example Form that uses a Library Question looks like:
 
