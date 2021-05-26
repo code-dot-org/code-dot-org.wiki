@@ -18,7 +18,7 @@ Variables. If you want a variable to be filled in later (ex. the name of a cours
 For most questions you can make the key (‘value’ for a multiple choice question, ‘name’ for the question title) whatever makes the most sense, keeping it lower-case with underscores for consistency. There are a few exceptions to this, see Rollup Questions.
 
 Once you have the questions you want, go over to the “JSON Editor” tab in the SurveyCreator. Copy the json and go to the Foorm Editor to get a preview of what it will look like on our site!
-Using the Foorm Editor
+## Using the Foorm Editor
 The Foorm Editor is located [here](https://levelbuilder-studio.code.org/foorm/editor). You need an account on levelbuilder with levelbuilder permissions. Talk to an engineer if you don’t have an account set up yet.
 
 On opening the editor, either click “Load Form” and select a form, or “New Form” if creating a new form. You will then see a json editor and preview panel. Any changes you make to the json will be visible in the preview within a second. If you don’t want to see changes as you write, you can turn off the live preview with the toggle at the top of the page.
@@ -85,7 +85,7 @@ Our current system lets you write and save forms into our database. If you need 
 ## JSON Basics
 JSON stands for “Javascript Object Notation”. It is a way to structure data--in our case, the configuration of a form. The JSON structure surrounds objects with curly braces: {}, and consists of key/value pairs, where the values can be JSON as well. Here’s a simple survey configuration:
 
-{
+`{
  "title": "A Sample Form",
  "pages": [
   {
@@ -115,7 +115,7 @@ JSON stands for “Javascript Object Notation”. It is a way to structure data-
    "description": "The first page"
   }
  ]
-}
+}`
 
 The curly braces surround the entire object. The “title” key is a property for the entire form, so it is inside the first set of curly braces. The value for “pages” is a list (indicated by [ ] at the start and end) of pages, which are themselves objects. Each key/value pair in a list or object is separated by a ‘,’. 
 Useful survey snippets
@@ -135,7 +135,7 @@ If you want to have a header for a matrix question that looks like the following
 Copy/paste the HTML below into a HTML element in SurveyJS (with updated text that you want under each set of numbers):
 
 
-<table style="width: 100%; border: 1px solid black; margin-left: auto; margin-right: auto;" cellpadding="1px"><caption> </caption>
+`<table style="width: 100%; border: 1px solid black; margin-left: auto; margin-right: auto;" cellpadding="1px"><caption> </caption>
 <tbody>
 <tr>
 <td style="width: 23%; padding-top: 3px; text-align: center; vertical-align: top;"><strong><span style="font-size: 10pt;">1<span style="color: #FFFFFF;">----</span>2</span></strong></td>
@@ -148,7 +148,7 @@ Copy/paste the HTML below into a HTML element in SurveyJS (with updated text tha
 <td style="width: 20.2019%; text-align: center; vertical-align: middle;"><span style="font-size: 10pt;"><strong>Very true of me now</strong></span></td>
 </tr>
 </tbody>
-</table>
+</table>`
 
 
 For Advanced Users
