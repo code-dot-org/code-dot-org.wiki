@@ -185,7 +185,8 @@ the type (always "library_item"), as well as
 the identifying information for the Library Question ("library_name", "library_version", and "name"). "name" references the library question name you specified when creating it ("feel_prepared" in the example above)
 
 
-{`<br>`
+Here's what an example Form that uses a Library Question looks like:
+`{`<br>`
   "published": true,`<br>`
   "pages": [`<br>`
     {`<br>`
@@ -200,10 +201,7 @@ the identifying information for the Library Question ("library_name", "library_v
       ]`<br>`
     }`<br>`
   ]`<br>`
-}`<br>`
-
-Here's what an example Form that uses a Library Question looks like:
-
+}`<br>``
 
 ## Simple Surveys
 "Simple surveys" are a way to easily conduct a survey of your choosing. You can specify the URL suffix where you can direct respondents (eg, studio.code.org/form/your_url_suffix). The process to create and launch a simple survey looks like the following:
