@@ -28,6 +28,8 @@ ELB => => multiple Frontend servers ([Elastic Compute Cloud](https://aws.amazon.
 
 [This ERB logic](https://github.com/code-dot-org/code-dot-org/blob/758149b9cbd4343d18563e99190eeb5bb8efddf2/cookbooks/cdo-varnish/templates/default/default.vcl.erb#L144) generates VCL that decides whether to route an HTTP request to dashboard or pegasus.
 
+Note that the Ruby `HTTPCache` [class](https://github.com/code-dot-org/code-dot-org/blob/staging/cookbooks/cdo-varnish/libraries/http_cache.rb) generates a hash that is used to generate CloudFront Behaviors, Varnish VCL, and Rack middleware logic that all implement the same HTTP routing/cache rules for different types of environments.
+
 [NGiNX](https://www.nginx.com/) (port `808{0,1}`) => Unix socket/s (`/run/unicorn/{dashboard,pegasus}.sock`)
 
 [Unicorn](https://bogomips.org/unicorn/) (UNIX socket/s) => Ruby application Rack server/s
