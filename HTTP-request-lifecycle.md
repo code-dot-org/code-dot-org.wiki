@@ -6,7 +6,18 @@
 
 (`dig code.org` => `54.192.37.35`, `whois 54.192.37.35` <sup>[output](https://gist.github.com/wjordan/1f2c60e3fec28dbef5c774f08fb3c675)</sup> shows it's an Amazon-owned IP, `AMAZO-CF2` == CloudFront.)
 
+Other "front door" domain names to code.org served by our main web application (pegasus & dashboard):
+
+* studio.code.org
+* advocacy.code.org
+* hourofcode.com
+* codeprojects.org
+
+All of the above domain names are configured in Route53 to resolve to the IP addresses of CloudFront Distributions.
+
 ## CDN / load-balancer
+
+Each CloudFront Distribution has multiple Origins configured. The most important Origin typically is a DNS name that resolves to an AWS Application Load Balancer (ELBv2).
 
 [CloudFront](https://aws.amazon.com/cloudfront/) => [Elastic Load Balancing](https://aws.amazon.com/elasticloadbalancing/) [ELB]
 
@@ -14,6 +25,8 @@ ELB => => multiple Frontend servers ([Elastic Compute Cloud](https://aws.amazon.
 
 ## Frontend Server
 [Varnish Cache](https://varnish-cache.org/) (port `80`) => port `8080` (dashboard) or port `8081` (pegasus) (depending on `Host` header: `code.org` => `pegasus`, `studio.code.org` => `dashboard`)
+
+[This ERB logic](https://github.com/code-dot-org/code-dot-org/blob/758149b9cbd4343d18563e99190eeb5bb8efddf2/cookbooks/cdo-varnish/templates/default/default.vcl.erb#L144) generates VCL that decides whether to route an HTTP request to dashboard or pegasus.
 
 [NGiNX](https://www.nginx.com/) (port `808{0,1}`) => Unix socket/s (`/run/unicorn/{dashboard,pegasus}.sock`)
 
