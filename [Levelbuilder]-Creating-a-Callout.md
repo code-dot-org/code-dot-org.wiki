@@ -131,9 +131,26 @@ A form like this should popup:
 }
 ```
 
-- In that SOME STUFF section, add a new line: `codeString: "{{the literal string of code you want it to find}}"`
+- In that SOME STUFF section, add a comma to the end of the previous last line and add new line: `codeString: "{{the literal string of code you want it to find}}"`
 
-This step is tricky - see the bottom of this article for a few examples of how this can look
+This step is tricky - here's a before-and-after of how this change could look (there are also examples at the bottom of the page).
+
+**Before:**
+```
+"codeStudio": {
+    "canReappear": true,
+    "dropletPaletteCategory": ""
+   },
+```
+
+**After:** (notice the extra comma at the end of the 2nd line in "codeStudio" that wasn't there before)
+```
+   "codeStudio": {
+    "canReappear": true,
+    "dropletPaletteCategory": "",
+     "codeString": "//Add your variable update here"
+   },
+```
 
 4. Update the markdown instructions to include a link that triggers the callout. Format (replace the stuff in red):
 
@@ -156,7 +173,7 @@ Congrats, you've created a callout that points to code in the workspace!
    "codeStudio": {
     "canReappear": true,
     "dropletPaletteCategory": "",
-     "codeString": "Add your variable update here"
+     "codeString": "//Add your variable update here"
    },
    "style": {
     "classes": ""
@@ -180,7 +197,7 @@ Congrats, you've created a callout that points to code in the workspace!
    "codeStudio": {
     "canReappear": true,
     "dropletPaletteCategory": "",
-     "codeString": "Add your if-statement here"
+     "codeString": "//Add your if-statement here"
    },
    "style": {
     "classes": ""
