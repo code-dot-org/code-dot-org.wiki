@@ -230,7 +230,8 @@ Congrats, you've created a callout that points to code in the workspace!
 You still need to press the "Add Callout" button, but then you can copy-and-paste this into the JSON blob and edit it directly
 
 ```
-{
+[
+ {
   "localization_key": "CSD U#L#.LEVEL - {{SAME THING IN 'on' PART OF JSON}}",
   "callout_text": "{{WHAT APPEARS IN THE CALLOUT}}",
   "element_id": "",
@@ -254,4 +255,5 @@ You still need to press the "Add Callout" button, but then you can copy-and-past
    }
   }
  }
+]
 ```
