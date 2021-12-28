@@ -12,4 +12,4 @@
 - [Adding Preloaded Design Elements in App Lab](/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Adding-Preloaded-Design-Elements-in-App-Lab)
 - [Adding Preloaded Animations to a Level in Game Lab](/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5D-Making-an-Authored-Hint)
 - [The Foorm Editor](/code-dot-org/code-dot-org/wiki/%5BLevelbuilder%5d-The-Foorm-Editor)
-
+- [Markdown](/code-dot-org/code-dot-org/wiki/Markdown)
