@@ -40,3 +40,11 @@ This is inside the expandable area
 - Bullet 2
 :::
 ```
+
+## Quote Bubbles
+
+These create colorful areas with large text that can be filled with quotes.
+
+```
+> Type in your quote here!
+```
