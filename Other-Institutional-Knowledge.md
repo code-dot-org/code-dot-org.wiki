@@ -4,6 +4,6 @@ For example, the text doesn't fit in a box
 
 Answer: [See this Slack thread](https://codedotorg.slack.com/archives/C02EEGWLHR8/p1647291171532549)
 
-* Add a height tag - look at [https://levelbuilder-studio.code.org/s/csa1-2022/lessons/6/levels/1](this level) for an example
+* Add a height tag - look at [this level] (https://levelbuilder-studio.code.org/s/csa1-2022/lessons/6/levels/1)for an example
 <img width="315" alt="image" src="https://user-images.githubusercontent.com/14046120/158274842-118b7550-3352-425c-ab5e-a98e5f926424.png">
 .
