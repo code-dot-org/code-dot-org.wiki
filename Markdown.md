@@ -48,3 +48,17 @@ These create colorful areas with large text that can be filled with quotes.
 ```
 > Type in your quote here!
 ```
+
+## Multiple New Lines in Markdown
+
+```
+## This is a heading
+Text text text
+
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+
+This would appear like 4-5 lines lower
+```
