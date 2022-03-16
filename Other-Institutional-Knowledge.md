@@ -12,3 +12,8 @@ Answer: [See this Slack thread](https://codedotorg.slack.com/archives/C02EEGWLHR
 ## How do I create a new level
 You cant 😔 New levels are created by cloning existing levels
 [See this Slack thread](https://codedotorg.slack.com/archives/C036XVC3CBF/p1647363398794209)
+
+
+## How do I add new emty lines
+hitting "enter" followed by &nbsp 
+[See this Slack thread](https://codedotorg.slack.com/archives/C036XVC3CBF/p1647450496474269)
