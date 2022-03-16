@@ -14,6 +14,10 @@ You cant 😔 New levels are created by cloning existing levels
 [See this Slack thread](https://codedotorg.slack.com/archives/C036XVC3CBF/p1647363398794209)
 
 
-## How do I add new emty lines
+## How do I add new empty lines
 hitting "enter" followed by &nbsp 
 [See this Slack thread](https://codedotorg.slack.com/archives/C036XVC3CBF/p1647450496474269)
+
+## Trying to edit a blocky level 
+Blockly levels are shared across every script they have ever been in, so you cannot edit them
+[See this Slack thread](https://codedotorg.slack.com/archives/C036XVC3CBF/p1647456164333499)
