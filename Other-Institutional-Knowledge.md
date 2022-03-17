@@ -21,3 +21,8 @@ hitting "enter" followed by &nbsp
 ## Trying to edit a blocky level 
 Blockly levels are shared across every script they have ever been in, so you cannot edit them
 [See this Slack thread](https://codedotorg.slack.com/archives/C036XVC3CBF/p1647456164333499)
+
+
+## Uploading a video to a new Stand alone video level failed
+Make sure you have both the Youtube code and an mp4
+[See this Slack thread](https://codedotorg.slack.com/archives/C036XVC3CBF/p1647454290604289)
