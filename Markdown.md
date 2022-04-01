@@ -19,7 +19,7 @@
 
 <br/>
 
-Expandable Example
+Click to Expand
 
 </div>
 ```
