@@ -13,3 +13,5 @@ So you made something as a _project_ and now you want to incorporate it as a _le
 ## Web Lab
 
 [Project to Level - Web Lab](https://www.loom.com/share/0958e6b4a8214a49bb9b2d4d61d92338)
+
+Requires using this widget: [https://web-lab-json.glitch.me/](https://web-lab-json.glitch.me/)
