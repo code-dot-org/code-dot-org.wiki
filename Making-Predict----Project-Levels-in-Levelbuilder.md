@@ -11,6 +11,8 @@ These are levels in the curriculum that are project-backed and have a contained 
 
 This guide shows what things need to be filled out in the individual level, the predict/contained level, and the project level. This guide is also applicable to just project-backed or just predict levels.
 
+**All of the screenshots are from the perspective of the individual level** that will be inserted into a lesson plan. If something is blank: that's because it's filled out in the corresponding predict or project level instead
+
 ![image](https://user-images.githubusercontent.com/68714964/195419641-31e36617-ce93-42b4-95da-4cd91c2c195a.png)
 
 ## Predict Level
