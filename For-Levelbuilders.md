@@ -16,4 +16,4 @@
 - [Markdown](/code-dot-org/code-dot-org/wiki/Markdown)
 - [Other Institutional Knowledge](https://github.com/code-dot-org/code-dot-org/wiki/Other-Institutional-Knowledge)
 - [Making a Level from a Project](https://github.com/code-dot-org/code-dot-org/wiki/Making-a-Level-from-a-Project)
-- [Predict / Project Levels])(https://github.com/code-dot-org/code-dot-org/wiki/Making-Predict----Project-Levels-in-Levelbuilder)
+- [Predict / Project Levels](https://github.com/code-dot-org/code-dot-org/wiki/Making-Predict----Project-Levels-in-Levelbuilder)
