@@ -1,7 +1,9 @@
-# Particles Module Validation Template
+# General Validation Template
+
+To be used in individual levels
 
 ```javascript
-//Make sure zParticlesModule is included as a library in this level
+//Make sure [CSC Module Helper Library] is included as a library in this level
 if (World.frameCount == 1) {
   //Everything in this if-statement will just run once, during the first frame of your level
   //README() //uncomment this to see the README for the helper library in the console of this level
