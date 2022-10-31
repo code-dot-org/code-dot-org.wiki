@@ -7,6 +7,7 @@ To be used in individual levels
 if (World.frameCount == 1) {
   //Everything in this if-statement will just run once, during the first frame of your level
   //README() //uncomment this to see the README for the helper library in the console of this level
+  //turnOnDebugging() //uncomment this to use a DEBUG global variable to control console.log statements in your code
   
   setFailTime(150); // Frames to wait before failing student
   setDelayTime(90); // Frames to wait after success before stopping program
