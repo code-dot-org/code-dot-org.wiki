@@ -26,7 +26,9 @@ if (World.frameCount == 1) {
       return true;
     }
     //If you made it here: we failed the criteria
-    console.log("Feedback string for testing - delete later");
+    if(DEBUG) {
+      console.log("Feedback string for testing - delete later");
+    }
     return false;
   }, "noSprites");  // include i18n feedback string
 }
