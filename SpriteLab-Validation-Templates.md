@@ -21,7 +21,7 @@ if (World.frameCount == 1) {
     
     //Add your logic here. For example: iterating through sprites or animations
     //Eventually, you need some kind of if-statement to determine if we passed the criteria
-    if(thing_to_test) {
+    if(true) {
       //If you made it here: we passed the criteria
       return true;
     }
