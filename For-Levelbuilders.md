@@ -19,4 +19,4 @@
 - [Predict / Project Levels](https://github.com/code-dot-org/code-dot-org/wiki/Making-Predict----Project-Levels-in-Levelbuilder)
 - Sprite Lab Validation
   - [Mike Harvey's Sprite Lab Google Site](https://sites.google.com/code.org/spritelab/home/getting-started)
-  - [Sprite Lab Validation Template - CSC Particles Module](https://github.com/code-dot-org/code-dot-org/wiki/SpriteLab-Validation-Templates)
+  - [Sprite Lab Validation Template](https://github.com/code-dot-org/code-dot-org/wiki/SpriteLab-Validation-Templates)
