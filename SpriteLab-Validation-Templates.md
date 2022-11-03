@@ -17,19 +17,15 @@ if (World.frameCount == 1) {
   //You can use criterion commands as helper functions: 
   //https://github.com/code-dot-org/code-dot-org/blob/staging/apps/src/p5lab/spritelab/commands/criterionCommands.js
   addCriteria(function() {
-    //You can reference global variables from helper library (use the README to remind what those are)
-    
-    //Add your logic here. For example: iterating through sprites or animations
-    //Eventually, you need some kind of if-statement to determine if we passed the criteria
-    if(true) {
-      //If you made it here: we passed the criteria
-      return true;
-    }
-    //If you made it here: we failed the criteria
-    if(DEBUG) {
-      console.log("Feedback string for testing - delete later");
-    }
-    return false;
+    //You can write code in here like if-statements and such, but if possible, try to abstract to a function.
+    //This isn't always possible, but should be the goal
+    return someFunction();
+    /* //alternatively:
+      if(someCondition) {
+        return true;
+      }
+      return false;
+
   }, "noSprites");  // include i18n feedback string
 }
 //Everything after this will run during each 'tick' of the draw loop in your level
