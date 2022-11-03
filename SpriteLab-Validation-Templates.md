@@ -25,6 +25,7 @@ if (World.frameCount == 1) {
         return true;
       }
       return false;
+    */
 
   }, "noSprites");  // include i18n feedback string
 }
