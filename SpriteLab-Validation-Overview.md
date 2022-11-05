@@ -85,7 +85,7 @@ addCriteria(function() {
 
 ## A Tangent: spriteIds and Events
 
-Several validation commands help us get access to things we might want to track in Sprite Lab:
+There are two useful functions that get used pretty often: `getSpriteIdsInUse()` and `getEventLog()`
 
 
 
