@@ -1,26 +1,40 @@
 # Spritelab Validation Overview
 
+![image](https://user-images.githubusercontent.com/68714964/200121872-e4ea7427-2ae2-44d4-863c-dfe06593613f.png)
+
 The validation box in a level can look intimidating. There's like almost no clue what should go inside - what's up with that?
 
 Maybe you start by experimenting and putting in a `console.log()` and see what happens?
 
-_img_
+![image](https://user-images.githubusercontent.com/68714964/200121931-afab1a32-9fed-4e51-a931-8f53a8cc5568.png)
 
-Well, it just prints over and over again. That's because **code in the validation box runs every frame of the animation**. It's like extra code run every time.
+Well, it just prints over and over again. 
+
+![image](https://user-images.githubusercontent.com/68714964/200121967-f148fbfc-9eb0-4b2b-a438-b5c3717c37b4.png)
+
+That's because **code in the validation box runs every frame of the animation**. It's like extra code that runs after your main Sprite Lab code has finished.
 
 But what if you wanted something to just happen once? Well, a nifty trick is to use the `World.frameCount` property, which keeps track of how many frames have occurred in a level. For example:
 
+![image](https://user-images.githubusercontent.com/68714964/200122041-6990912d-27d4-46c9-aa9c-733a9b2acdc0.png)
+
+...results in...
+
+![image](https://user-images.githubusercontent.com/68714964/200122080-f1c31a5b-58a1-4bc8-806f-51bca780dc66.png)
+
+However, you might notice that the `Finish` button has disappeared from the level: 
+
+![image](https://user-images.githubusercontent.com/68714964/200122096-a3bd93b5-a044-4798-8cd2-cfecf89faecf.png)
+
+You can't actually move on! That's because validation expects you to tell it when the level is over... which we haven't done. This is where we get some help from our engineer friends in the next section...
+
+**Summary:**
 ```javascript
 if(World.frameCount == 1) {
-  console.log("here!");
+  console.log("Anything in this if-statement will just happen once, on the first frame");
 }
+console.log("Anything outside the if-statement will happen every frame of the animation, over and over again");
 ```
-
-Will just print once! Hooray!
-
-However, you might notice that the `Finish` button has disappeared from the level - you can't actually move on! That's because validation is expecting you to tell it when the level is over... which we haven't done. This is where we get some help from our engineer friends
-
-**Summary:** _Img w/if statement and exactly-once vs all the time_
 
 ## Validation Functions
 
