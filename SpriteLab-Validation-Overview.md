@@ -32,32 +32,40 @@ You can't actually move on! That's because validation expects you to tell it whe
 ```javascript
 if(World.frameCount == 1) {
   console.log("Anything in this if-statement will just happen once, on the first frame");
-}
+}a
 console.log("Anything outside the if-statement will happen every frame of the animation, over and over again");
 ```
 
 ## Validation Functions
 
-There are two sets of functions we can use for validation: [Validation Helper Functions]() and [Criterion Commands](). Let's start with validation helper functions:
+There are two sets of functions we can use for validation: [Validation Commands](https://github.com/code-dot-org/code-dot-org/blob/staging/apps/src/p5lab/spritelab/commands/validationCommands.js) and [Criterion Commands](https://github.com/code-dot-org/code-dot-org/blob/staging/apps/src/p5lab/spritelab/commands/criterionCommands.js). Let's start with a few important new validation commands:
 
-_img w/setFail, setDelay, and check()_
+![image](https://user-images.githubusercontent.com/68714964/200122268-a8284acd-2d87-4fca-8e89-84f10128eace.png)
 
-- Explain setFail and why it's on the inside
-- Explain setDelay and why it's on the inside
-- explain check and why it's on the outside
+- `setFail` sets how long a level should wait before a feedback message appears. A purple bar will go across the bottom of the screen for the number of frames you tell it. **This should always be called just once, inside the if-statement**.
+- `setDelay` sets how long a level should wait once a student successfully completes a level and show a green bar along the bottom. If the level was waiting for an event, the purple bar will reset and the green will appear instead. **This should always be called just once, inside the if-statement**.
+- `check` is what starts our validation logic to check if the level is complete or not. **This should always be called on every frame of the animation, outside the if-statement**.
 
-_gif of failing validation bar_
+![validation-animation](https://user-images.githubusercontent.com/68714964/200123724-040dd0b3-df59-43cd-8451-77c2771aee12.gif)
 
-To actually validate the level, we need to use the `addCriteria` function
+To actually validate the level, we need to use the `addCriteria` function. For example, the animation above was created using this code:
 
-_img with addCriteria and return true
+![image](https://user-images.githubusercontent.com/68714964/200123809-b2e4eb60-783d-404c-b5e0-7290c9229e5a.png)
 
-- Explain structure of function
-- Explain feedback strings
+In general, this function looks like this:
 
-We can write our own code in these functions, including code from our helper libraries:
+```javascript
+addCriteria(function() {
+  // Add your logic here
+  // return true to pass validation; return false if it hasn't passed yet
+}, "validationString");
+```
 
-_img using getSprites() to check for number of sprites_
+- The `function` gets called every frame of the level until it returns true. Once it returns true, it stops running.
+- The `"validationString"` is a key for the feedback string that a student sees if they fail the validation. It should match one of the keys in this [`en_us.json`](https://github.com/code-dot-org/code-dot-org/blob/staging/apps/i18n/spritelab/en_us.json) file.
+  - There's a process for adding new feedback strings, but let's save that for another page in the wiki.
+
+We can write our own code in these functions, including calling functions from the validation commands. For example, `getEventLog()` is a validation command I can use to check how many events have occurred over the course of the level.
 
 We can also use native Sprite Lab syntax here. For example, if there was something I knew how to do in Sprite Lab, I can code it there and press "Show Code" to see what the syntax is here
 
