@@ -18,7 +18,7 @@ But what if you wanted something to just happen once? Well, a nifty trick is to 
 
 ![image](https://user-images.githubusercontent.com/68714964/200122041-6990912d-27d4-46c9-aa9c-733a9b2acdc0.png)
 
-...results in...
+...results in it just being printed once:
 
 ![image](https://user-images.githubusercontent.com/68714964/200122080-f1c31a5b-58a1-4bc8-806f-51bca780dc66.png)
 
@@ -48,7 +48,9 @@ There are some functions hard-coded into Sprite Lab that we can use for validati
 
 ![validation-animation](https://user-images.githubusercontent.com/68714964/200123724-040dd0b3-df59-43cd-8451-77c2771aee12.gif)
 
-To actually validate the level, we need to use the `addCriteria` function. For example, the animation above was created using this code:
+To actually validate the level, we need to use the `addCriteria` function. **Always use this function inside the if-statment, so it runs just once**. 
+
+For example, the animation above was created using this code:
 
 ![image](https://user-images.githubusercontent.com/68714964/200123809-b2e4eb60-783d-404c-b5e0-7290c9229e5a.png)
 
@@ -84,6 +86,24 @@ addCriteria(function() {
 ```
 
 ## A Tangent: Sprites and Events
+
+When sprites are created on the screen, they're given a unique `id` in the order they're created. These ids are surprisingly simple: they're just a number. So the first sprite created on the screen has an `id` of 0:
+
+![image](https://user-images.githubusercontent.com/68714964/200136888-3d7dfd19-3c62-4f4b-9d0c-096ec740ff8e.png)
+
+When you click or touch a sprite, it creates an `event`. Events are also surprisingly simple - they're just strings formatted a specific way. Here's how click events look:
+
+![clickEvents](https://user-images.githubusercontent.com/68714964/200137237-5ab79daf-2f52-461b-a01e-8decc27f9e3d.gif)
+
+Generally, click events look like `whenClick: [spriteId]` or `whileClick: [spriteId]`.
+
+Here's how touch events look:
+
+![touchEvents](https://user-images.githubusercontent.com/68714964/200137297-a176bde3-4e6e-4fca-bbe7-1a101628438f.gif)
+
+Generally, touch events look like `whenTouch: [movingSpriteId] [touchedSpriteId]` or `whileTouch: [movingSpriteId] [touchedSpriteId]`
+
+
 
 There are two useful functions that get used pretty often: `getSpriteIdsInUse()` and `getEventLog()`
 
