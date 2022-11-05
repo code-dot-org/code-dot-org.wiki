@@ -38,7 +38,7 @@ console.log("Anything outside the if-statement will happen every frame of the an
 
 ## Validation Functions
 
-There are two sets of functions we can use for validation: [Validation Commands](https://github.com/code-dot-org/code-dot-org/blob/staging/apps/src/p5lab/spritelab/commands/validationCommands.js) and [Criterion Commands](https://github.com/code-dot-org/code-dot-org/blob/staging/apps/src/p5lab/spritelab/commands/criterionCommands.js). Let's start with a few important new validation commands:
+There are some functions hard-coded into Sprite Lab that we can use for validation: [Validation Commands](https://github.com/code-dot-org/code-dot-org/blob/staging/apps/src/p5lab/spritelab/commands/validationCommands.js). Let's start with a few important new validation commands:
 
 ![image](https://user-images.githubusercontent.com/68714964/200122268-a8284acd-2d87-4fca-8e89-84f10128eace.png)
 
@@ -69,11 +69,27 @@ We can write our own code in these functions, including calling functions from t
 
 We can also use native Sprite Lab syntax here. For example, if there was something I knew how to do in Sprite Lab, I can code it there and press "Show Code" to see what the syntax is here
 
-_gif showing how to get code to check costume_
+![getCode](https://user-images.githubusercontent.com/68714964/200124542-d43d1d36-e9ad-4946-913b-4630ac929c81.gif)
 
 And then use it in `addCriteria`
 
-_code showing checking for a specific costume_
+```javascript
+addCriteria(function() {
+  //Get all of the spriteIds in use. getSpriteIdsInUse returns an array of sprites in the order they're created.
+  var sprites = getSpriteIdsInUse();
+  //Check that we have at least one sprite and that it is the purple bunny
+  return sprites.length >=1 && isCostumeEqual(sprites[0], "purple bunny");
+}, "noPurpleBunny");
+```
+
+## A Tangent: spriteIds and Events
+
+Several validation commands help us get access to things we might want to track in Sprite Lab:
+
+
+
+
+## Multiple Criteria & Using Functions
 
 When you have multiple criteria, they're checked in the same order they're written. We can use this to our advantage to make more complex and specific feedback:
 
