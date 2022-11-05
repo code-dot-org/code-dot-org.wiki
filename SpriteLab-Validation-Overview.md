@@ -62,6 +62,7 @@ addCriteria(function() {
 ```
 
 - The `function` gets called every frame of the level until it returns true. Once it returns true, it stops running.
+  - The example above isn't actually working code because it doesn't return true or false. If I wanted to use this as a real example in a level, I could add `return true` to the end, which would make me pass the level no matter what.
 - The `"validationString"` is a key for the feedback string that a student sees if they fail the validation. It should match one of the keys in this [`en_us.json`](https://github.com/code-dot-org/code-dot-org/blob/staging/apps/i18n/spritelab/en_us.json) file.
   - There's a process for adding new feedback strings, but let's save that for another page in the wiki.
 
