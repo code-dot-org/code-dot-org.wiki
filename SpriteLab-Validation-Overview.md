@@ -79,7 +79,7 @@ addCriteria(function() {
   //Get all of the spriteIds in use. getSpriteIdsInUse returns an array of sprites in the order they're created.
   var sprites = getSpriteIdsInUse();
   //Check that we have at least one sprite and that it is the purple bunny
-  return sprites.length >=1 && isCostumeEqual(sprites[0], "purple bunny");
+  return sprites.length >=1 && isCostumeEqual({id: sprites[0]}, "purple bunny");
 }, "noPurpleBunny");
 ```
 
