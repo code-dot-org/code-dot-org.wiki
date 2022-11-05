@@ -83,7 +83,7 @@ addCriteria(function() {
 }, "noPurpleBunny");
 ```
 
-## A Tangent: spriteIds and Events
+## A Tangent: Sprites and Events
 
 There are two useful functions that get used pretty often: `getSpriteIdsInUse()` and `getEventLog()`
 
