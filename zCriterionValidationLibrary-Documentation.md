@@ -267,7 +267,7 @@ addCriteria(function() {
 ```
 
 
-# <a name="#eventValidation">Event Validation</a>
+# <a name="eventValidation">Event Validation</a>
 
 ## Functions
 
@@ -472,7 +472,7 @@ addCriteria(function() {
 ```
 
 
-# <a name="#promptPrintValidation">Prompt & Print Validation</a>
+# <a name="promptPrintValidation">Prompt & Print Validation</a>
 
 ## Functions
 
@@ -532,7 +532,7 @@ addCriteria(function() {
  }, "cscBookcoverNoPromptAnswered");
 ```
 
-# <a name="#worldValidation">World Validation</a>
+# <a name="worldValidation">World Validation</a>
 
 <a name="checkSetBackground"></a>
 
