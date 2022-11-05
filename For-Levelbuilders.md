@@ -21,3 +21,4 @@
   - [Mike Harvey's Sprite Lab Google Site](https://sites.google.com/code.org/spritelab/home/getting-started)
   - [Sprite Lab Validation Template](https://github.com/code-dot-org/code-dot-org/wiki/SpriteLab-Validation-Templates)
   - [Feedback String Previewer Level](https://levelbuilder-studio.code.org/levels/32953)
+  - [zCriterionValidationLibrary Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zCriterionValidationLibrary-Documentation)
