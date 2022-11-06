@@ -2,12 +2,34 @@
 
 To use these functions, **make sure to include the [zCriterionValidationLibrary](https://levelbuilder-studio.code.org/libraries/zCriterionValidationLibrary/) helper library with your level!**
 
+- <a href="#validationTemplate">Validation Template</a>
 - <a href="#helperFunctions">Helper Functions</a>
 - <a href="#spriteValidation">Sprite Validation</a>
 - <a href="#eventValidation">Event Validation</a>
 - <a href="#promptPrintValidation">Prompt & Print Validation</a>
 - <a href="#worldValidation">World Validation</a>
 
+# <a name="validationTemplate">Validation Template</a>
+
+Copy-and-paste as the starting validation code for each level that will use this library.
+
+```javascript
+if(World.frameCount == 1) {
+  setFailTime(150);
+  setDelayTime(90);
+  setupPrevious(); 
+
+  addCriteria(function() {
+    //update to the criteria you want
+    return true;
+  }, "");
+
+}
+getHelperVars();
+// drawHandsOnUnclickedSprites() //uncomment on levels where the user needs to click sprites to advance
+check();
+updatePrevious();
+```
 # <a name="helperFunctions">Helper Functions</a>
 
 ## Functions
