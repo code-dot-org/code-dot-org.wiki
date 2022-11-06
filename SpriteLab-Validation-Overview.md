@@ -193,9 +193,11 @@ addCriteria(function()
   }
 ), "noTouchingSprites");
 ```
-### Hey! Don't actually write validation code like this! This is an example just to prove a point!
+### Holy crap that's a lot of code just to check one thing!
 
-Lets start talking about helper libraries and criterion functions that can help simplify all of this.
+### Don't actually write validation code like this! This is an example just to prove a point!
+
+Let's start talking about helper libraries and criterion functions that can help simplify all of this.
 
 **Summary:**
 - spriteIds are just numbers in the order they're created. You can use `getSpriteIdsInUse()` to get a list of current sprite Ids.
