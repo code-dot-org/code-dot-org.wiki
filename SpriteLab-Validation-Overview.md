@@ -1,5 +1,7 @@
 # Spritelab Validation Overview
 
+TLDR: jump to <a href="#readyForValidation">I'm Ready - Let's Write Validation Code</a>
+
 - <a href="#gettingStarted">Getting Started</a>
 - <a href="#validationFunctions">Validation Functions</a>
 - <a href="#tangentSpritesEvents">A Tangent: Sprites and Events</a>
