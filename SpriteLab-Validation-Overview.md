@@ -1,10 +1,10 @@
 # Spritelab Validation Overview
 
-- ## <a href="#gettingStarted">Getting Started</a>
-- ## <a href="#validationFunctions">Validation Functions</a>
-- ## <a href="#tangentSpritesEvents">A Tangent: Sprites and Events</a>
-- ## <a href="#criterionCommands">Criterion Commands & Helper Libraries</a>
-- ## <a href="#readyForValidation">I'm Ready - Let's Write Validation Code</a>
+- <a href="#gettingStarted">Getting Started</a>
+- <a href="#validationFunctions">Validation Functions</a>
+- <a href="#tangentSpritesEvents">A Tangent: Sprites and Events</a>
+- <a href="#criterionCommands">Criterion Commands & Helper Libraries</a>
+- <a href="#readyForValidation">I'm Ready - Let's Write Validation Code</a>
 
 ## <a name="gettingStarted">Getting Started</a>
 
