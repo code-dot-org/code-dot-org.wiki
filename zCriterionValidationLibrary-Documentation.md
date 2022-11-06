@@ -1,4 +1,4 @@
-# Validation Functions
+# zCriterionValidationLibrary Functions
 
 To use these functions, **make sure to include the [zCriterionValidationLibrary](https://levelbuilder-studio.code.org/libraries/zCriterionValidationLibrary/) helper library with your level!**
 
