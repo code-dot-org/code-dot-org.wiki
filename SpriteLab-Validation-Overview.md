@@ -276,7 +276,7 @@ You can also create your own helper libraries to help with validation, which cou
 ![image](https://user-images.githubusercontent.com/68714964/200150163-4d24a25d-8bd1-4e1d-aa6d-771b56e5f5f1.png)
 
 **Summary:**
-- Use [criterion commands]((https://github.com/code-dot-org/code-dot-org/blob/staging/apps/src/p5lab/spritelab/commands/criterionCommands.js)) to simplify `addCriteria` functions
+- Use [criterion commands](https://github.com/code-dot-org/code-dot-org/blob/staging/apps/src/p5lab/spritelab/commands/criterionCommands.js) to simplify `addCriteria` functions
 - Use helper libraries to simplify `addCriteria` functions. When in doubt, use the [zCriterionValidationLibrary](https://github.com/code-dot-org/code-dot-org/wiki/zCriterionValidationLibrary-Documentation)
   - If you do, use the template in the documentation page for each level
 - You can create your own helper library to help with validation
