@@ -30,8 +30,8 @@ getHelperVars();
 check();
 updatePrevious();
 ```
-# <a name="helperFunctions">Helper Functions</a>
 
+# <a name="helperFunctions">Helper Functions</a>
 ## Functions
 
 <dl>
@@ -188,10 +188,7 @@ drawHandsOnUnclickedSprites(); // <-----------
 check();
 updatePrevious();
 ```
-
-
-# <a name="spriteValidation">Sprite Validation</a>
-
+ # <a name="spriteValidation">Sprite Validation</a>
 ## Functions
 
 <dl>
@@ -287,10 +284,7 @@ addCriteria(function() {
     return checkSpriteSpeech(spriteIds[0]);
   }, "noSpeech");
 ```
-
-
-# <a name="eventValidation">Event Validation</a>
-
+ # <a name="eventValidation">Event Validation</a>
 ## Functions
 
 <dl>
@@ -492,10 +486,7 @@ addCriteria(function() {
    return checkAtLeastNEvents(1);
  }, "noEvents");
 ```
-
-
-# <a name="promptPrintValidation">Prompt & Print Validation</a>
-
+ # <a name="promptPrintValidation">Prompt & Print Validation</a>
 ## Functions
 
 <dl>
@@ -553,9 +544,7 @@ addCriteria(function() {
    return checkAtLeastNPromptsAnswered(1);
  }, "cscBookcoverNoPromptAnswered");
 ```
-
 # <a name="worldValidation">World Validation</a>
-
 <a name="checkSetBackground"></a>
 
 ## checkSetBackground() ⇒ <code>boolean</code>
