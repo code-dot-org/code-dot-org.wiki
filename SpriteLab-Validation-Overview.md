@@ -1,5 +1,13 @@
 # Spritelab Validation Overview
 
+- ## <a href="#gettingStarted">Getting Started</a>
+- ## <a href="#validationFunctions">Validation Functions</a>
+- ## <a href="#tangentSpritesEvents">A Tangent: Sprites and Events</a>
+- ## <a href="#criterionCommands">Criterion Commands & Helper Libraries</a>
+- ## <a href="#readyForValidation">I'm Ready - Let's Write Validation Code</a>
+
+## <a name="gettingStarted">Getting Started</a>
+
 ![image](https://user-images.githubusercontent.com/68714964/200121872-e4ea7427-2ae2-44d4-863c-dfe06593613f.png)
 
 The validation box in a level can look intimidating. There's like almost no clue what should go inside - what's up with that?
@@ -36,7 +44,7 @@ if(World.frameCount == 1) {
 console.log("Anything outside the if-statement will happen every frame of the animation, over and over again");
 ```
 
-## Validation Functions
+## <a name="validationFunctions">Validation Functions</a>
 
 There are some functions hard-coded into Sprite Lab that we can use for validation: [Validation Commands](https://github.com/code-dot-org/code-dot-org/blob/staging/apps/src/p5lab/spritelab/commands/validationCommands.js). Let's start with a few important new validation commands:
 
@@ -86,7 +94,7 @@ addCriteria(function() {
 ```
 You can add multiple `addCriteria` functions to a level to check for different things. If you do, they follow these rules:
 - Each criteria is checked until it becomes true. Once it's true, it is no longer checked.
-- At the end of the time `failTime`, the criteria are examined in the same order you code them in the level and the top-most feedback string is displayed. This means you should write criteria in the order you expect students to complete a level
+- At the end of the `failTime`, the criteria are examined in the same order you code them in the level and the top-most feedback string is displayed. This means you should write criteria to match the order of tasks you expect students to complete in a level (ie: "add a sprite, then add an event, then have the sprite say something when you click it").
 - In the console, there is a helpful debugging message that displays the state of each criteria. 
 
 ![debugCriteria](https://user-images.githubusercontent.com/68714964/200138903-a4a1e9be-0b3f-46b1-9961-f841e2e2638a.gif)
@@ -99,18 +107,28 @@ if(World.frameCount == 1) {
   setFailTime(150);
   setDelayTime(90);
 
+  //first criteria
   function addCriteria(function() {
     //Add your validation code and return true or false
     //To make this easier to templatize: right now this just returns true
     return true;
   }, "validationString");
 
+  //second criteria
+  function addCriteria(function() {
+    //Add your validation code and return true or false
+    //To make this easier to templatize: right now this just returns true
+    return true;
+  }, "validationString");
+
+  //etc etc
+
 }
 
 check();
 ```
 
-## A Tangent: Sprites and Events
+## <a name="tangentSpritesEvents">A Tangent: Sprites and Events</a>
 
 When sprites are created on the screen, they're given a unique `id` in the order they're created. These ids are surprisingly simple: they're just a number. So the first sprite created on the screen has an `id` of 0:
 
@@ -160,7 +178,7 @@ addCriteria(function()
   if(mostRecentEvent.includes("Touch") == false) {
     return false;
   }
-  //This means mostRecentEvent is a string with the format "whenTouching: # #"
+  //This means mostRecentEvent is a string with the format "whenTouch: # #"
   //So let's split the string by the spaces to isolate the last two spriteIds
   var eventComponents = mostRecentEvent.split(" ");
   var movingSpriteId = eventComponents[1];
@@ -175,7 +193,15 @@ addCriteria(function()
 ```
 **Does that feel like a lot? Yah - I think so too.** So lets start talking about helper libraries and criterion functions that can help simplify all of this.
 
-## Criterion Commands & Helper Libraries
+**Summary:**
+- spriteIds are just numbers in the order they're created. You can use `getSpriteIdsInUse()` to get a list of current sprite Ids.
+- events are just strings formatted a certain way. You can use `getEventLog()` to get a list of all the events that have occurred while a level has been running
+  - Click events look like `whenClick: [spriteId]`
+  - Touch events look like `whenTouch: [movingSpriteId] [touchedSpriteId]`
+- Some native Sprite Lab functions use selectors, like `{costume: 'purple bunny'}`, which affects all sprites with that property.
+- All of this makes from-scratch validation code long and complex - **use criterion commands and libraries instead** (see below)
+
+## <a name="criterionCommands">Criterion Commands & Helper Libraries</a>
 
 The ideal validation for a level has as many `addCriteria` functions as it needs, but each criteria function is at most 3 lines and typically relies on calls to external functions:
 
@@ -204,7 +230,7 @@ check();
 ```
 This is only possible with the use of **criterion commands** and **helper libraries**.
 
-**Criterion commands** are defined by engineers and are available by default in any Sprite Lab level. [You can view the criteron commands here](https://github.com/code-dot-org/code-dot-org/blob/staging/apps/src/p5lab/spritelab/commands/criterionCommands.js). All of the functions in the above example are criterion commands and can be used in any sprite lab level.
+**Criterion commands** are defined by engineers and are available by default in any Sprite Lab level. [You can view the criterion commands here](https://github.com/code-dot-org/code-dot-org/blob/staging/apps/src/p5lab/spritelab/commands/criterionCommands.js). All of the functions in the above example are criterion commands and can be used in any sprite lab level.
 
 **Helper libraries** can be added to a level on a case-by-base basis within the levelbuilder editor. They have a convention of starting with `z` so that they are loaded _after_ all of the other libraries are loaded (this is kind of a hack to make this happen).
 
@@ -232,4 +258,47 @@ getHelperVars(); // <--- only when using zCriterionValidationLibrary helper libr
 check();
 updatePrevious(); // <--- only when using zCriterionValidationLibrary helper library
 ```
-To learn more about what these functions do, check out the documentation!
+These extra functions are required to use other functions in the library. A quick summary is:
+- `setupPrevious()` sets up your validation code to also keep track of the state of the animation during the previous frame. This allows you to check when new events happen, or if an action happened at the same time as an event (like a sprite says something when clicked)
+  - This is surprisingly tricky to keep track of without a helper library, and also super necessary for most post-Hello World sprite lab levels that use events.
+- `getHelperVars()` gets the state of the level in the current frame (ie: current sprites, current event log, current background, etc) so they can be used in the `addCriteria` functions
+- `updatePrevious()` saves the state of the level to a `previous` object (which we already setup). This lets us check when new events occur.
+  - For example: comparing `getEventLog()` to `previous.eventLog` lets us know if a new event happened this frame
+
+You can also create your own helper libraries to help with validation, which could be useful for special blocks use in certain levels. For example, `storylab` blocks have their own validation library that have additional functions for the `setHeading` and `setSubheading` blocks.
+
+![image](https://user-images.githubusercontent.com/68714964/200150163-4d24a25d-8bd1-4e1d-aa6d-771b56e5f5f1.png)
+
+**Summary:**
+- Use [criterion commands]((https://github.com/code-dot-org/code-dot-org/blob/staging/apps/src/p5lab/spritelab/commands/criterionCommands.js)) to simplify `addCriteria` functions
+- Use helper libraries to simplify `addCriteria` functions. When in doubt, use the [zCriterionValidationLibrary](https://github.com/code-dot-org/code-dot-org/wiki/zCriterionValidationLibrary-Documentation)
+  - If you do, use the template in the documentation page for each level
+- You can create your own helper library to help with validation
+
+## <a name="readyForValidation">I'm Ready - Let's Write Validation Code</a>
+
+1) Add the [zCriterionValidationLibrary](https://github.com/code-dot-org/code-dot-org/wiki/zCriterionValidationLibrary-Documentation) helper library to your level. **Use Ctrl+click** to add it to the box!
+
+![image](https://user-images.githubusercontent.com/68714964/200139299-1b1677ad-2e55-4466-8daa-1cca732f7099.png)
+
+2) Copy-and-paste this template into the level:
+```javascript
+if(World.frameCount == 1) {
+  setFailTime(150);
+  setDelayTime(90);
+  setupPrevious(); 
+
+  addCriteria(function() {
+    //update to the criteria you want
+    return true;
+  }, "");
+
+}
+getHelperVars();
+// drawHandsOnUnclickedSprites() //uncomment on levels where the user needs to click sprites to advance
+check();
+updatePrevious();
+```
+3) Read the [zCriterionValidationLibrary Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zCriterionValidationLibrary-Documentation) to determine what types of functions you can use for validation. Many functions include links to existing levels you can reference.
+
+4) Add your `addCriteria()` functions for each thing you want to test
