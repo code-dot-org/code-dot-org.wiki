@@ -305,7 +305,7 @@ getHelperVars();
 check();
 updatePrevious();
 ```
-3) Read the [zCriterionValidationLibrary Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zCriterionValidationLibrary-Documentation) to determine what types of functions you can use for validation. Many functions include links to existing levels you can reference.
+3) Read the [zCriterionValidationLibrary Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zCriterionValidationLibrary-Documentation) and the [criterion commands](https://github.com/code-dot-org/code-dot-org/blob/staging/apps/src/p5lab/spritelab/commands/criterionCommands.js) to determine what types of functions you can use for validation. Many functions include links to existing levels you can reference.
 
 4) Add your `addCriteria()` functions for each thing you want to test
 
