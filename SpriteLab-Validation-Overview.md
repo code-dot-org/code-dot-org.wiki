@@ -309,6 +309,4 @@ updatePrevious();
 
 4) Add your `addCriteria()` functions for each thing you want to test
 
-5) Either use an existing [feedback string](https://github.com/code-dot-org/code-dot-org/blob/staging/apps/i18n/spritelab/en_us.json), or create a new tab at the bottom of [this Validation Strings Google Sheet](https://docs.google.com/spreadsheets/d/1qnCtzg5lxfyFt7-vuUy_UYMhs-f96wxM6A-Vxj3L8n4/edit#gid=0) and add the feedback string there
-  - See the `cscLandmark` and `cscBookcover` tabs as examples
-  - This part could use a more formal process, but for now: this is what we've got!
+5) Either use an existing [feedback string](https://github.com/code-dot-org/code-dot-org/blob/staging/apps/i18n/spritelab/en_us.json), or create a new tab at the bottom of [this Validation Strings Google Sheet](https://docs.google.com/spreadsheets/d/1qnCtzg5lxfyFt7-vuUy_UYMhs-f96wxM6A-Vxj3L8n4/edit#gid=0) and add the feedback string there. See the `cscLandmark` and `cscBookcover` tabs as examples. (This part could use a more formal process, but for now: this is what we've got!)
