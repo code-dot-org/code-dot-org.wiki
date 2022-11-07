@@ -2,6 +2,8 @@
 
 To use these functions, **make sure to include the [zCriterionValidationLibrary](https://levelbuilder-studio.code.org/libraries/zCriterionValidationLibrary/) helper library with your level!**
 
+When looking at a function: if there's a **See:** link, then it will take you to a level that uses that function for validation.
+
 - <a href="#validationTemplate">Validation Template</a>
 - <a href="#helperFunctions">Helper Functions</a>
 - <a href="#spriteValidation">Sprite Validation</a>
