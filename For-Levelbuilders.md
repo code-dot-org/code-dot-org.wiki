@@ -22,5 +22,6 @@
   - [Feedback String Previewer Level](https://levelbuilder-studio.code.org/levels/32953)
   - [zCriterionValidationLibrary Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zCriterionValidationLibrary-Documentation)
   - [zFunctionMachine Helper Library Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zFunctionMachine-Helper-Library-Documentation)
+  - [zParticlesModule Helper Library Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zParticlesModule-Validation-Documentation)
   - [Validation Strings Google Sheet](https://docs.google.com/spreadsheets/d/1qnCtzg5lxfyFt7-vuUy_UYMhs-f96wxM6A-Vxj3L8n4/edit) for drafting and updating validation strings
     - [Video on how this works](https://www.loom.com/share/6a0d6c28b5784f77a24a671a5a95c9e2)
