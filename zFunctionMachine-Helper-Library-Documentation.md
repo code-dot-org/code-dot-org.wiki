@@ -1,8 +1,8 @@
 # zFunctionMachine Helper Library Documentation
 
-Make sure you add the `zFunctionMachine` library to your level. **Use Ctrl+Click** to add it to your library!
+Make sure you add the `zFunctionMachine` library to your level. **Use Ctrl+Click** to add the library to your level!
 
-**Prerequisite:** You also need the `zCriterionValidationLibrary` library in your level too. **Use Ctrl+Click** to add it to your library too!
+**Prerequisite:** You also need the `zCriterionValidationLibrary` library in your level too. **Use Ctrl+Click** to add the library to your level!
 
 - <a href="#validationTemplate">Validation Template</a>
 - <a href="#helperFunctions">Helper Functions</a>
