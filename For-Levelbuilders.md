@@ -19,9 +19,13 @@
 - [Predict / Project Levels](https://github.com/code-dot-org/code-dot-org/wiki/Making-Predict----Project-Levels-in-Levelbuilder)
 - [Sprite Lab Validation Overiew](https://github.com/code-dot-org/code-dot-org/wiki/SpriteLab-Validation-Overview)
   - [Mike Harvey's Sprite Lab Google Site](https://sites.google.com/code.org/spritelab/home/getting-started)
-  - [Feedback String Previewer Level](https://levelbuilder-studio.code.org/levels/32953)
   - [zCriterionValidationLibrary Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zCriterionValidationLibrary-Documentation)
   - [zFunctionMachine Helper Library Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zFunctionMachine-Helper-Library-Documentation)
   - [zParticlesModule Helper Library Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zParticlesModule-Validation-Documentation)
+- Validation Strings
   - [Validation Strings Google Sheet](https://docs.google.com/spreadsheets/d/1qnCtzg5lxfyFt7-vuUy_UYMhs-f96wxM6A-Vxj3L8n4/edit) for drafting and updating validation strings
     - [Video on how this works](https://www.loom.com/share/6a0d6c28b5784f77a24a671a5a95c9e2)
+  - [Part 1: Exporting Validation Strings](https://app.tango.us/app/workflow/Exporting-Validation-Strings-7ea8447733de4291914a17b321856026)
+  - [Part 2: Creating the Update Request](https://app.tango.us/app/workflow/Creating-the-Update-Request-7a85991ff25048a2894ca715846bb57f)
+  - [Feedback String Previewer Level](https://levelbuilder-studio.code.org/levels/32953)
+
