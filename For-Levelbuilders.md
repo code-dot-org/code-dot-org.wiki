@@ -17,8 +17,9 @@
 - [Other Institutional Knowledge](https://github.com/code-dot-org/code-dot-org/wiki/Other-Institutional-Knowledge)
 - [Making a Level from a Project](https://github.com/code-dot-org/code-dot-org/wiki/Making-a-Level-from-a-Project)
 - [Predict / Project Levels](https://github.com/code-dot-org/code-dot-org/wiki/Making-Predict----Project-Levels-in-Levelbuilder)
-- [Sprite Lab Validation Overiew](https://github.com/code-dot-org/code-dot-org/wiki/SpriteLab-Validation-Overview)
+- Sprite Lab
   - [Mike Harvey's Sprite Lab Google Site](https://sites.google.com/code.org/spritelab/home/getting-started)
+- [Sprite Lab Validation Overiew](https://github.com/code-dot-org/code-dot-org/wiki/SpriteLab-Validation-Overview)
   - [zCriterionValidationLibrary Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zCriterionValidationLibrary-Documentation)
   - [zFunctionMachine Helper Library Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zFunctionMachine-Helper-Library-Documentation)
   - [zParticlesModule Helper Library Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zParticlesModule-Validation-Documentation)
