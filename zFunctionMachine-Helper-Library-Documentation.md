@@ -1,7 +1,31 @@
-# zFunctioinMachine Helper Library Documentation
+# zFunctionMachine Helper Library Documentation
 
+Make sure you add the `zFunctionMachine` library to your level. **Use Ctrl+Click** to add it to your library!
+
+**Prerequisite:** You also need the `zCriterionValidationLibrary` library in your level too. **Use Ctrl+Click** to add it to your library too!
+
+- <a href="#validationTemplate">Validation Template</a>
 - <a href="#helperFunctions">Helper Functions</a>
 - <a href="#validationFunctions">Validation Functions</a>
+
+# <a name="validationTemplate">Validation Template</a>
+Copy-and-paste this into each level you want to validate using this library
+
+```javascript
+if(World.frameCount == 1) {
+  setFailTime(150);
+  setDelayTime(90);
+  setupPrevious();
+  setupFunctionValidation(); // <-----------
+
+  // addCriteria functions here
+
+}
+getHelperVars(); 
+check();
+updatePrevious();
+updateFunctionValidation();
+```
 
 # <a name="helperFunctions">Helper Functions</a>
 ## Functions
@@ -17,8 +41,8 @@ created in the <a href="https://levelbuilder-studio.code.org/pools/FunctionBlock
 <dt><a href="#checkValidation">checkValidation()</a> ⇒ <code>boolean</code></dt>
 <dd><p>Checks if we&#39;re in a level that involves validation. This function is designed to be called <strong>within the helper code for a custom block, <em>not</em> in validation code itself</strong>.</p>
 </dd>
-<dt><a href="#addFunctionEvent">addFunctionEvent(eventObj)</a></dt>
-<dd><p>Adds a new custom event to the special variable keeping track of things for the special function machine blocks. The event should be an object with properties, but the specific format can be whatever makes the most sense <strong>as long as it&#39;s consistent</strong>. This function is designed to be called <strong>within the helper code for a custom block, <em>not</em> in validation code itself</strong>.</p>
+<dt><a href="#addFunctionBlock">addFunctionBlock(blockObj)</a></dt>
+<dd><p>Adds a new custom block to the special variable keeping track of things for the special function machine blocks. The block should be an object with properties, but the specific format can be whatever makes the most sense <strong>as long as it&#39;s consistent</strong>. This function is designed to be called <strong>within the helper code for a custom block, <em>not</em> in validation code itself</strong>.</p>
 </dd>
 </dl>
 
@@ -73,46 +97,46 @@ updateFunctionValidation(); // <-----------
 Checks if we're in a level that involves validation. This function is designed to be called **within the helper code for a custom block, _not_ in validation code itself**.
 
 **Kind**: global function  
-**Returns**: <code>boolean</code> - true if we're in a level we want to validate and has the `zFunctionMachine` helper library imported, and false otherwise  
+**Returns**: <code>boolean</code> - true if we're in a level we want to validate and false otherwise. Does _not_ check if the zFunctionMachine helper library has been added to the level.  
+**See**: [addTwoBlock Custom Block](https://levelbuilder-studio.code.org/pools/FunctionBlocks/blocks/FunctionBlocks_addTwoBlock/edit)  
 **Example**  
 ```js
-//This function appears in the [addTwoBlock](https://levelbuilder-studio.code.org/pools/FunctionBlocks/blocks/FunctionBlocks_addTwoBlock/edit) custom block
 function addTwoBlock() {
   //For Validation
   if(typeof checkValidation === 'function' && checkValidation()) { // <-------------
-    var newEventObj = {
+    var newBlockObj = {
       blockName: 'addTwo',
       input: input
     };
-    addFunctionEvent(newEventObj);
+    addFunctionBlock(newBlockObj);
   }
   //Function
   input = input + 2;
   output = input;
 }
 ```
-<a name="addFunctionEvent"></a>
+<a name="addFunctionBlock"></a>
 
-## addFunctionEvent(eventObj)
-Adds a new custom event to the special variable keeping track of things for the special function machine blocks. The event should be an object with properties, but the specific format can be whatever makes the most sense **as long as it's consistent**. This function is designed to be called **within the helper code for a custom block, _not_ in validation code itself**.
+## addFunctionBlock(blockObj)
+Adds a new custom block to the special variable keeping track of things for the special function machine blocks. The block should be an object with properties, but the specific format can be whatever makes the most sense **as long as it's consistent**. This function is designed to be called **within the helper code for a custom block, _not_ in validation code itself**.
 
 **Kind**: global function  
+**See**: [addTwoBlock Custom Block](https://levelbuilder-studio.code.org/pools/FunctionBlocks/blocks/FunctionBlocks_addTwoBlock/edit)  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| eventObj | <code>object</code> | an object representing a custom event for the custom blocks in this level. |
+| blockObj | <code>object</code> | an object representing a custom block in this level. |
 
 **Example**  
 ```js
-//This function appears in the [addTwoBlock](https://levelbuilder-studio.code.org/pools/FunctionBlocks/blocks/FunctionBlocks_addTwoBlock/edit) custom block
 function addTwoBlock() {
   //For Validation
   if(typeof checkValidation === 'function' && checkValidation()) {
-    var newEventObj = { // <---- this is the custom event object
+    var newBlockObj = { // <---- this is the custom block object
       blockName: 'addTwo',
       input: input
     };
-    addFunctionEvent(newEventObj);  // <-------------
+    addFunctionBlock(newBlockObj);  // <-------------
   }
   //Function
   input = input + 2;
@@ -120,30 +144,92 @@ function addTwoBlock() {
 }
 ```
 # <a name="ValidationFunctions">Validation Functions</a>
-<a name="getFunctionEvents"></a>
+## Functions
 
-## getFunctionEvents() ⇒ <code>array</code>
-Gets the current event log for the special function events created from custom function machine blocks**.
+<dl>
+<dt><a href="#getFunctionBlocks">getFunctionBlocks()</a> ⇒ <code>array</code></dt>
+<dd><p>Gets the current block log for the custom function machine blocks.</p>
+</dd>
+<dt><a href="#checkNewFunctionBlockThisFrame">checkNewFunctionBlockThisFrame()</a> ⇒ <code>boolean</code></dt>
+<dd><p>Checks if a new function machine block was used with an event.</p>
+</dd>
+<dt><a href="#getMostRecentFunctionBlock">getMostRecentFunctionBlock()</a> ⇒ <code>Object</code></dt>
+<dd><p>Gets the most recent function block object that occurred</p>
+</dd>
+<dt><a href="#checkThisFunctionBlockThisFrame">checkThisFunctionBlockThisFrame(blockName)</a> ⇒ <code>boolean</code></dt>
+<dd><p>Checks if a specific function machine block was used with an event.</p>
+</dd>
+</dl>
+
+<a name="getFunctionBlocks"></a>
+
+## getFunctionBlocks() ⇒ <code>array</code>
+Gets the current block log for the custom function machine blocks.
 
 **Kind**: global function  
-**Returns**: <code>array</code> - An array of the events that have occurred so far in the level. Each element of the array is an object in a specific format.  
+**Returns**: <code>array</code> - An array of the blocks that have occurred so far in the level. Each element of the array is an object in a specific format.  
+**See**: [Click here for an example Level that uses this function](https://levelbuilder-studio.code.org/levels/42512)  
 **Example**  
 ```js
-if(World.frameCount == 1) {
-  setFailTime(150);
-  setDelayTime(90);
-  setupPrevious();
-  setupFunctionValidation();
+addCriteria(function() {
+  var functionBlocks = getFunctionBlocks();
+  return functionBlocks.length >= 1;
+}, "noFunctionBlocks");
+```
+<a name="checkNewFunctionBlockThisFrame"></a>
 
-  // addCriteria functions here
-  addCriteria(function() {
-    var functionEvents = getFunctionEvents(); // <------------
-    return functionEvents.length >= 1;
-  }, "noFunctionBlocks");
+## checkNewFunctionBlockThisFrame() ⇒ <code>boolean</code>
+Checks if a new function machine block was used with an event.
 
-}
-getHelperVars();
-check();
-updatePrevious();
-updateFunctionValidation();
+**Kind**: global function  
+**Returns**: <code>boolean</code> - True if the function machine block was used with an event, false otherwise  
+**See**: [Click here for an example Level that uses this function](https://levelbuilder-studio.code.org/levels/42512)  
+**Example**  
+```js
+addCriteria(function() {
+  //Check if the first sprite had an event that caused a function block to run
+  return checkThisSpriteClickedThisFrame(spriteIds[0]) && checkNewFunctionBlockThisFrame();
+}, "noFunctionBlocks");
+```
+<a name="getMostRecentFunctionBlock"></a>
+
+## getMostRecentFunctionBlock() ⇒ <code>Object</code>
+Gets the most recent function block object that occurred
+
+**Kind**: global function  
+**Returns**: <code>Object</code> - The function block object, which always has a `blockName` property but the other properties may vary based on the block.  
+**Example**  
+```js
+addCriteria(function() {
+  //Check if a represent block had an input of 5 was added to a 'when run' block
+  var block = getMostRecentFunctionBlock();
+  return block.blockName == "represent" && block.input == 5;
+}, "wrongRepresentBlock");
+```
+**Example**  
+```js
+addCriteria(function() {
+  //Check if a represent block had an input of 5 was added to a click event
+  var block = getMostRecentFunctionBlock();
+  return checkNewFunctionBlockThisFrame() && block.blockName == "represent" && block.input == 5;
+}, "noRepresentWithClick");
+```
+<a name="checkThisFunctionBlockThisFrame"></a>
+
+## checkThisFunctionBlockThisFrame(blockName) ⇒ <code>boolean</code>
+Checks if a specific function machine block was used with an event.
+
+**Kind**: global function  
+**Returns**: <code>boolean</code> - True if the function machine block was used with an event, false otherwise  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| blockName | <code>String</code> | the name of the block. Must be the same as the hard-coded name used when creating block objects within the block helper function (see addFunctionBlock() for an example) |
+
+**Example**  
+```js
+addCriteria(function() {
+  //Check if the first sprite caused a represent block to trigger
+  return checkThisSpriteClickedThisFrame(spriteIds[0]) && checkThisFunctionBlockThisFrame("represent");
+}, "noFunctionBlocks");
 ```
