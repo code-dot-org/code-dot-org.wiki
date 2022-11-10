@@ -19,11 +19,11 @@
 - [Predict / Project Levels](https://github.com/code-dot-org/code-dot-org/wiki/Making-Predict----Project-Levels-in-Levelbuilder)
 - Sprite Lab
   - [Mike Harvey's Sprite Lab Google Site](https://sites.google.com/code.org/spritelab/home/getting-started)
-- [Sprite Lab Validation Overview (read this first)](https://github.com/code-dot-org/code-dot-org/wiki/SpriteLab-Validation-Overview)
+- [**Sprite Lab Validation Overview (read this first)**](https://github.com/code-dot-org/code-dot-org/wiki/SpriteLab-Validation-Overview)
   - [zCriterionValidationLibrary Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zCriterionValidationLibrary-Documentation)
   - [zFunctionMachine Helper Library Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zFunctionMachine-Helper-Library-Documentation)
   - [zParticlesModule Helper Library Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zParticlesModule-Validation-Documentation)
-- [Validation Strings Overview (read this first)](https://github.com/code-dot-org/code-dot-org/wiki/Feedback-Strings-Overview)
+- [**Validation Strings Overview (read this first)**](https://github.com/code-dot-org/code-dot-org/wiki/Feedback-Strings-Overview)
   - [Validation Strings Google Sheet](https://docs.google.com/spreadsheets/d/1qnCtzg5lxfyFt7-vuUy_UYMhs-f96wxM6A-Vxj3L8n4/edit) for drafting and updating validation strings
     - [Video on how this works](https://www.loom.com/share/6a0d6c28b5784f77a24a671a5a95c9e2)
   - [Part 1: Exporting Validation Strings](https://app.tango.us/app/workflow/Exporting-Validation-Strings-7ea8447733de4291914a17b321856026)
