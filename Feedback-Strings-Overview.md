@@ -116,6 +116,29 @@ Feedback strings can contain XML blocks as well. In the [Validation Strings Inte
 
 ![image](https://user-images.githubusercontent.com/68714964/200981220-8f54ef4b-bd21-4ae2-be69-1b26d82fd336.png)
 
-Getting the XML incorrect can lead to an awkward experience for students, so it's a good idea to test the XML first.
+Getting the XML incorrect can lead to an awkward experience for students, so it's a good idea to test the XML first. Here's a way to do that:
 
-_Letting Mike add to this with the tip about previewing in authored hints_
+1) Create the block(s) you want to use in an empty levelbuilder level, then highlight it
+
+![image](https://user-images.githubusercontent.com/68714964/201197416-8303955e-bfbb-40bf-80b9-adb18dea6e3f.png)
+
+2) In the Extra Links menu, select "Copy Selected Block to Clipboard"
+
+![image](https://user-images.githubusercontent.com/68714964/201197519-e79ac290-55aa-4571-b228-b0d8962c4d20.png)
+
+3) Go to edit the level you're in and find the Authored Hints section. Type `<xml></xml>` into the box.
+
+![image](https://user-images.githubusercontent.com/68714964/201197638-2b3fd42b-ccb3-4ae8-9af0-13600033956f.png)
+
+4) Paste the code you copied from the level in-between the `<xml></xml>` tags
+
+![image](https://user-images.githubusercontent.com/68714964/201197742-4eb268eb-c5b2-4f7e-8bb2-b4280b2d9f35.png)
+
+5) Scroll down to Authored Hints JSON. Copy the `"hint_markdown"` value EXCEPT the starting and ending quotes
+
+![image](https://user-images.githubusercontent.com/68714964/201198031-aa76026d-d6bd-4ee3-a5c8-bc3966314059.png)
+
+6) Go to the Feedback String spreadsheet and paste it into the feedback string you want to use.
+
+
+
