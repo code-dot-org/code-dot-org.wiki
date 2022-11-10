@@ -19,6 +19,8 @@
 - [Predict / Project Levels](https://github.com/code-dot-org/code-dot-org/wiki/Making-Predict----Project-Levels-in-Levelbuilder)
 - Sprite Lab
   - [Mike Harvey's Sprite Lab Google Site](https://sites.google.com/code.org/spritelab/home/getting-started)
+  - [Animation JSON Widget](https://animation-json-widget.glitch.me/)
+    - [Video on how this works](https://www.loom.com/share/11c722a0f6ab40e18b046dd98dddc681)
 - [**Sprite Lab Validation Overview (read this first)**](https://github.com/code-dot-org/code-dot-org/wiki/SpriteLab-Validation-Overview)
   - [zCriterionValidationLibrary Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zCriterionValidationLibrary-Documentation)
   - [zFunctionMachine Helper Library Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zFunctionMachine-Helper-Library-Documentation)
