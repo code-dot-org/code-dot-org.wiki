@@ -28,7 +28,7 @@ if(World.frameCount == 1) {
 
 }
 getHelperVars();
-// drawHandsOnUnclickedSprites() //uncomment on levels where the user needs to click sprites to advance
+// drawHandsOnUnclickedSprites(); //uncomment on levels where the user needs to click sprites to advance
 check();
 updatePrevious();
 ```
