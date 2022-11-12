@@ -15,7 +15,7 @@ You cant 😔 New levels are created by cloning existing levels
 
 
 ## How do I add new empty lines
-hitting "enter" followed by &nbsp 
+hitting "enter" followed by &nbsp; 
 [See this Slack thread](https://codedotorg.slack.com/archives/C036XVC3CBF/p1647450496474269)
 
 ## Trying to edit a blocky level 
