@@ -214,3 +214,250 @@ World blocks not involving sprites - DARK PURPLE
     0.99
   ]
 ```
+
+## Block Text & Parameter Options - Overview
+
+When you create a block, you can set the inputs that a user can use when interacting with a block using `{}` notation. Using the Burst block as an example:
+
+![image](https://user-images.githubusercontent.com/68714964/201503911-bfce4842-4d2a-40ba-8736-43946fa6b31e.png)
+
+Creating the text for this block actually looks like this line in the `Config` area:
+
+```javascript
+"blockText": "create {EFFECT} effect with {NUM} {ANIMATION_NAME} sprites"
+```
+
+Where `{EFFECT}`. `{NUM}`, and `{ANIMATION_NAME}` are variables that are defined in the `args` section of the Config area. When seen as a whole, it looks like this:
+
+![image](https://user-images.githubusercontent.com/68714964/201503902-2c2d4e35-4aa1-4037-a16f-a3d93c1f9abc.png)
+
+It can be tricky to see, but `args` is an _array_ of `{key: value}` objects, where each object describes one of the arguments. Each argument **must** have a `name` key. Additional keys can determine the format of the argument. For example:
+
+```javascript
+  {
+    "name": "NUM",
+    "type": "Number"
+  }
+```
+
+The `"type": "Number"` pair tells Sprite Lab to only allow Number or Variable blocks to fit in that slot, resulting in this puzzle-piece slot:
+
+![image](https://user-images.githubusercontent.com/68714964/201504050-856155e7-27f9-4c93-8226-499fa1edaee7.png)
+
+Similarly, the `"customInput": "costumePicker"` pair for "ANIMATION_NAME" tells Sprite Lab to generate a sprite costume picker:
+
+![image](https://user-images.githubusercontent.com/68714964/201504080-36b01599-b6cd-497c-bb9a-c27f52d68121.png)
+
+**You're Not Crazy: There's No Consistency Here Other Than Having A `name` key**. In this example, it's not like all of them have a `type` key that tells Sprite Lab what kind of input to generate. Instead, it bases this decision off of the other keys provided. For example: Providing an `options` key means Sprite Lab will generate a dropdown menu.
+
+Because of this: the best way to figure out what kind of inputs you want is to look at existing blocks and copy what they do.
+
+## Block Text & Parameter Options - TLDR Steps
+
+1) Find an existing block with parameters like the one you want to use in your block, and copy-and-paste the corresponding `args` element into your block.
+
+**Number Block:** 
+![image](https://user-images.githubusercontent.com/68714964/201504223-dca6818b-9dd6-4e8b-993b-1f7956f44096.png)
+
+```javascript
+  {
+    "name": "VAL",
+    "type": "Number"
+  }
+```
+
+- [Burst Block](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_makeBurst/edit)
+- [Location At](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_locationAt/edit)
+- [Sprite Say Time](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_spriteSayTime/edit)
+
+**Text Block:** 
+![image](https://user-images.githubusercontent.com/68714964/201504665-0a8524dd-af48-499a-989b-8adae8ee73eb.png)
+
+```javascript
+    {
+      "name": "QUESTION",
+      "type": "String"
+    }
+```
+
+- [Set Prompt](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_setPrompt/edit)
+- [Prompt With Choices](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_setPromptWithChoices/edit)
+- [Sprite Say Time](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_spriteSayTime/edit)
+
+
+**Type Your Own Number:** 
+![image](https://user-images.githubusercontent.com/68714964/201504200-69b772e9-92dc-4fae-a521-e0dd0550c3e6.png)
+
+```javascript
+    {
+      "name": "DISTANCE",
+      "type": "Number",
+      "field": true
+    }
+```
+
+- [Burst Block](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_makeBurst/edit)
+- [Location Modifier](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_locationModifier/edit)
+- [Setup Sim Block](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_setupSim/edit)
+
+**Type Your Own Text:** 
+![image](https://user-images.githubusercontent.com/68714964/201504803-e3130223-7c1e-43f9-b105-070050b9bb13.png)
+
+```javascript
+    {
+      "name": "SPEECH",
+      "type": "String",
+      "field": true
+    }
+```
+
+- [Sprite Say](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_spriteSay/edit)
+
+**Variable Selector Dropdown:** 
+![image](https://user-images.githubusercontent.com/68714964/201504317-1a1042b5-3530-418e-8997-87b233bca34a.png)
+
+- [Change Variable By](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_changeVarBy/edit)
+
+```javascript
+  {
+    "name": "VARIABLE",
+    "variableInput": true
+  }
+```
+
+**Costume Picker**: 
+![image](https://user-images.githubusercontent.com/68714964/201504217-5af1409b-1f2d-4b8f-a5db-22b2a5e2f508.png)
+
+```javascript
+    {
+      "name": "ANIMATION_NAME",
+      "customInput": "costumePicker"
+    }
+```
+
+- [Burst Block](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_makeBurst/edit)
+- [Make New Sprite](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_makeNewSpriteAnon/edit)
+
+**Sprite Input**: 
+![image](https://user-images.githubusercontent.com/68714964/201504281-c0363df5-13fc-4b56-91b5-e3ec968a4250.png)
+
+```javascript
+  {
+    "name": "SPRITE",
+    "type": "Sprite"
+  }
+```
+
+- isCostumeEqual(https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_isCostumeEqual/edit)
+- [isTouching](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_isTouchingSprite/edit)
+
+**Dropdown Menu:**
+
+```javascript
+    {
+      "name": "OPT",
+      "options": [
+        [
+          "follow",
+          "\"follow\""
+        ],
+        [
+          "avoid",
+          "\"avoid\""
+        ]
+      ]
+    }
+```
+
+- [Target Sprite](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_addTarget/edit)
+- [Burst Block](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_makeBurst/edit)
+- [Location Modifier](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_locationModifier/edit)
+
+**Location:** 
+![image](https://user-images.githubusercontent.com/68714964/201504232-8de0f128-df60-4399-90bc-970d9fea28a7.png)
+
+```javascript
+    {
+      "name": "LOC1",
+      "type": "Location"
+    }
+```
+
+- [Make New Sprite](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_makeNewSpriteAnon/edit)
+- [Location Modifier](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_locationModifier/edit)
+
+**Location Picker:**
+![image](https://user-images.githubusercontent.com/68714964/201504488-c62cce9d-1ca3-4d8f-8fc2-9c1904620054.png)
+
+```javascript
+    {
+      "name": "LOCATION",
+      "customInput": "locationPicker"
+    }
+```
+
+- [Location Picker](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_location_picker/edit)
+
+**Behavior:** 
+![image](https://user-images.githubusercontent.com/68714964/201504425-46b05df4-0ad6-4b35-b78a-be79ed8daf61.png)
+
+```javascript
+    {
+      "name": "BEHAVIOR",
+      "type": "Behavior"
+    }
+```
+
+- [Add Behavior](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_addBehaviorSimple/edit)
+
+**Sound Picker:** 
+![image](https://user-images.githubusercontent.com/68714964/201504526-c1c7bf51-24a6-45b2-8394-6d228a500eca.png)
+
+```javascript
+    {
+      "name": "SOUND",
+      "customInput": "soundPicker"
+    }
+```
+
+- [Play Sound Block](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_playSound/edit)
+
+**Colour:** 
+![image](https://user-images.githubusercontent.com/68714964/201504578-7c2fcbd5-fc4f-48d5-a471-7abc1fcab3b4.png)
+
+```javascript
+    {
+      "name": "COLOR",
+      "type": "Colour"
+    }
+```
+
+- [Set Background Color](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_setBackground/edit)
+
+**Background Picker:** 
+![image](https://user-images.githubusercontent.com/68714964/201504609-19eac83e-c7e7-4608-8f97-2449724af196.png)
+
+```javascript
+    {
+      "name": "IMG",
+      "customInput": "backgroundPicker"
+    }
+```
+
+- [Set Background Image As](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_setBackgroundImageAs/edit)
+
+**Add an artificial break in your block text for readability** 
+![image](https://user-images.githubusercontent.com/68714964/201504749-efd724f6-d582-4afb-88d3-c4fc6e6e2deb.png)
+
+```javascript
+  "blockText": "show title screen {BREAK} title {TITLE} subtitle {SUBTITLE}",
+  "args": [
+    {
+      "name": "BREAK",
+      "dummy": true
+    }
+```
+
+- [Show Title Screen](https://levelbuilder-studio.code.org/pools/GamelabJr/blocks/gamelab_showTitleScreen/edit)
+
+Sidenote: there may be other parameter options [listed here](https://github.com/code-dot-org/code-dot-org/blob/staging/apps/src/blockly/addons/cdoConstants.js)
