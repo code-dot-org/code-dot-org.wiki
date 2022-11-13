@@ -31,7 +31,7 @@ This behavior I'm about to describe is truly the dumbest thing I've encountered 
 
 4) Bookmark this page, because the list of block pools at https://levelbuilder-studio.code.org/pools doesn't refresh automatically and only once a new block has been made in this pool.
 
-## Creating a New Block
+## Creating a New Block - Overview
 
 Once you have a block pool, you can click the "Create New Block" link at the top of the page
 
@@ -83,6 +83,134 @@ Most of the time, you will fill your function with existing Sprite Lab commands 
 
 ![showCode](https://user-images.githubusercontent.com/68714964/201453606-f3e7971e-e5e7-42cf-9d24-9ab267585987.gif)
 
+### 6) Saving & Cloning buttons
+
+When you're finished, press the "Create Block" button (if you're editing a block, this will say "Update Block" instead).
+
+There are a few special cases where you'll use the "Clone Block" button (see below), but for the most part you can ignore it.
+
+## Creating a New Block - TLDR Steps
+
+1) Press the "Create New Block" button in the block pool you want to create from
+2) Type "Experimental" into the **Category** field
+3) In a new tab: find a block with a similar style as the block you want to create (ie: has Sprite inputs, or has a dropdown, or is an event block, or is an inline connector block).
+4) Copy-and-paste the `config` of that block to the block you're creating
+5) Tweak the config file (or find more blocks to copy from) until the block looks the way you want it to
+6) Set the appropriate color based on what the block does (see the Block Colors section below)
+7) Set the `func` field to a function name that makes sense to you
+8) In the helper code section: define that function
+9) Write the behavior you want for the block in the function you just created
+10) Press the Save Block button
+
+## Block Color Guidelines
+
+This block makes sprites (or is just a block pointing to sprites) - RED 
+![image](https://user-images.githubusercontent.com/68714964/201503650-437824ba-51b6-4fec-b9ee-45960d918136.png)
 
 
+```javascript
+  "color": [
+    355,
+    ".7",
+    ".7"
+  ]
+```
 
+This block does stuff to existing sprites - TEAL 
+![image](https://user-images.githubusercontent.com/68714964/201503601-545eea91-cbb7-46e6-9daa-b2f83042912b.png)
+
+
+```javascript
+  "color": [
+    184,
+    1,
+    0.74
+  ]
+```
+
+literal location objects - YELLOW  
+![image](https://user-images.githubusercontent.com/68714964/201503641-fd3ed791-83cb-4e64-a14c-0729fa7677c2.png)
+
+- (this seems to get set automatically when you tell Game Lab the block is a location)
+
+event block but not `when run` - DARK GREEN 
+![image](https://user-images.githubusercontent.com/68714964/201503613-670ab315-3431-44a1-a39b-24656da6473a.png)
+
+
+```javascript
+  "color": [
+    140,
+    1,
+    0.74
+  ]
+```
+
+Behaviors - LIGHT GREEN 
+![image](https://user-images.githubusercontent.com/68714964/201503620-86bf2774-5bd4-460f-a03b-fc280fa10191.png)
+
+
+```javascript
+  "color": [
+    136,
+    ".84",
+    ".80"
+  ]
+```
+
+loops - PINK 
+![image](https://user-images.githubusercontent.com/68714964/201503679-0569a101-cd86-4884-b6c5-8a76e55cc675.png)
+
+
+```javascript
+  "color": [
+    322,
+    0.9,
+    0.95
+  ]
+```
+
+Booleans / Conditionals - DARK BLUE 
+![image](https://user-images.githubusercontent.com/68714964/201503627-bbf0141c-128f-4133-adb0-62b27447af3e.png)
+
+
+```javascript
+  "color": [
+    197,
+    0.88,
+    0.78
+  ]
+```
+
+Variables / Numbers - LIGHT PURPLE 
+![image](https://user-images.githubusercontent.com/68714964/201503667-abc0fbc3-327b-40b4-871e-3286bfbbe727.png)
+
+
+```javascript
+  "color": [
+    312,
+    0.32,
+    0.62
+  ]
+```
+
+World blocks not involving sprites - DARK PURPLE 
+![image](https://user-images.githubusercontent.com/68714964/201503688-79713629-ff55-4611-a843-f664d39fc1b2.png)
+
+
+```javascript
+  "color": [
+    258,
+    "0.35",
+    "0.62"
+  ]
+```
+
+`when run` or similar blocks that could replace it - ORANGE
+
+```javascript
+  "color": [
+    39,
+    1,
+    0.99
+  ]
+```
