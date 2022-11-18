@@ -69,6 +69,9 @@ This function should get called in the validation code for every validation leve
 <dt><a href="#drawHandsOnUnclickedSprites">drawHandsOnUnclickedSprites()</a></dt>
 <dd><p>Displays animated hands on sprites that need to be clicked to complete a level</p>
 </dd>
+<dt><a href="#extendFailTime">extendFailTime(n)</a> ⇒ <code>boolean</code></dt>
+<dd><p>Extends the fail time in a level, such as when the user interacts with a sprite.</p>
+</dd>
 </dl>
 
 <a name="member"></a>
@@ -172,7 +175,7 @@ updatePrevious(); // <-----------
 Displays animated hands on sprites that need to be clicked to complete a level
 
 **Kind**: global function  
-**See**: [Sprite Click Example](https://levelbuilder-studio.code.org/levels/41269)  
+**See**: [Click Here for Sprite Click Example](https://levelbuilder-studio.code.org/levels/41269)  
 **Example**  
 ```js
 if(World.frameCount == 1) {
@@ -189,6 +192,30 @@ getHelperVars();
 drawHandsOnUnclickedSprites(); // <-----------
 check();
 updatePrevious();
+```
+<a name="extendFailTime"></a>
+
+## extendFailTime(n) ⇒ <code>boolean</code>
+Extends the fail time in a level, such as when the user interacts with a sprite.
+
+**Kind**: global function  
+**Returns**: <code>boolean</code> - always returns true so it can be used within the `return` part of criterion commands.  
+**See**
+
+- [Click here for example - extending after answering prompt](https://levelbuilder-studio.code.org/levels/41449/)
+- [Click here for example - extending whenever a click event happens regardless of validation](https://levelbuilder-studio.code.org/levels/41451/)
+
+
+| Param | Type | Description |
+| --- | --- | --- |
+| n | <code>number</code> | the amount of frames to extend the fail time by. |
+
+**Example**  
+```js
+//Extends the fail time by 45 frames (1.5 seconds)
+addCriteria(function() {
+   return checkAtLeastNPromptsAnswered(1) && extendFailTime(45);
+ }, "cscFunctionsPromptNotAnswered");
 ```
  # <a name="spriteValidation">Sprite Validation</a>
 ## Functions
@@ -215,7 +242,7 @@ Checks if a particular sprite was moved from the default (200, 200) location in 
 
 **Kind**: global function  
 **Returns**: <code>boolean</code> - true if the specific sprite was moved before the level started, and false otherwise  
-**See**: [Check if we move the sprite](https://levelbuilder-studio.code.org/levels/41259/)  
+**See**: [Click here for example - Check if we move the sprite](https://levelbuilder-studio.code.org/levels/41259/)  
 
 | Param | Description |
 | --- | --- |
@@ -234,7 +261,7 @@ Checks if the sprite's size has been changed from the default. *Not* designed to
 
 **Kind**: global function  
 **Returns**: <code>boolean</code> - true if the specific sprite is not still the default size, and false otherwise  
-**See**: [Check if we resized a sprite](https://levelbuilder-studio.code.org/levels/41221/)  
+**See**: [Click here for example - Check if we resized a sprite](https://levelbuilder-studio.code.org/levels/41221/)  
 
 | Param | Description |
 | --- | --- |
@@ -253,7 +280,7 @@ Checks if the sprite's costume has been changed from the default. *Not* designed
 
 **Kind**: global function  
 **Returns**: <code>boolean</code> - true if the specific sprite is not the default costume, and false otherwise  
-**See**: [Add a landmark](https://levelbuilder-studio.code.org/levels/41276/)  
+**See**: [Click here for example - Add a landmark](https://levelbuilder-studio.code.org/levels/41276/)  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -274,7 +301,7 @@ Checks if a particular sprite was speaking when the program started running. _No
 
 **Kind**: global function  
 **Returns**: <code>boolean</code> - true if the specific sprite is speaking when the program is run, and false otherwise  
-**See**: [Make your characters say something](https://levelbuilder-studio.code.org/levels/41231/)  
+**See**: [Click here for example - Make your characters say something](https://levelbuilder-studio.code.org/levels/41231/)  
 
 | Param | Description |
 | --- | --- |
@@ -320,6 +347,15 @@ addCriteria(function() {
 <dt><a href="#checkPromptWithEvent">checkPromptWithEvent()</a> ⇒ <code>boolean</code></dt>
 <dd><p>Checks if Checks if a prompt appeared with an event</p>
 </dd>
+<dt><a href="#trackSpriteSpeech">trackSpriteSpeech(spriteId)</a></dt>
+<dd><p>Updates current sprite speech for given sprite id. Meant to be called every frame, similar to getHelperVars()</p>
+</dd>
+<dt><a href="#updatePrevSpriteSpeech">updatePrevSpriteSpeech(spriteId)</a></dt>
+<dd><p>Keeps track of previous frame sprite speech. Meant to be called just before the end of the validation loop, similar to updatePrevious();</p>
+</dd>
+<dt><a href="#checkNewSpriteSpeakThisFrame">checkNewSpriteSpeakThisFrame(spriteId)</a></dt>
+<dd><p>Checks if the sprite&#39;s speech changed this frame, either because started speaking or because saying something new</p>
+</dd>
 </dl>
 
 <a name="checkNumClickedSprites"></a>
@@ -329,7 +365,7 @@ Checks for the number of **unique** sprites that have been clicked over the cour
 
 **Kind**: global function  
 **Returns**: <code>boolean</code> - true if at least n sprites have been clicked throughout the level, false otherwise  
-**See**: [Click 2 sprites level](https://levelbuilder-studio.code.org/levels/41269/)  
+**See**: [Click here for example - Click 2 sprites level](https://levelbuilder-studio.code.org/levels/41269/)  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -348,7 +384,7 @@ Checks for the number of **unique** sprites that have been touched over the cour
 
 **Kind**: global function  
 **Returns**: <code>boolean</code> - true if at least n sprites have been touched throughout the level, false otherwise  
-**See**: [Touch all landmarks level](https://levelbuilder-studio.code.org/levels/41466/)  
+**See**: [Click here for example - Touch all landmarks level](https://levelbuilder-studio.code.org/levels/41466/)  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -406,7 +442,7 @@ Checks if a particular sprite was touched this frame
 
 **Kind**: global function  
 **Returns**: <code>boolean</code> - true if the specific sprite was touched this frame, and false otherwise  
-**See**: [Check touching most recent landmark](https://levelbuilder-studio.code.org/levels/41281/)  
+**See**: [Click here for example - Check touching most recent landmark](https://levelbuilder-studio.code.org/levels/41281/)  
 
 | Param | Description |
 | --- | --- |
@@ -425,7 +461,7 @@ Checks if a particular sprite was clicked this frame
 
 **Kind**: global function  
 **Returns**: <code>boolean</code> - true if the specific sprite was clicked this frame, and false otherwise  
-**See**: [Check if Hank says something when clicked](https://levelbuilder-studio.code.org/levels/41265/)  
+**See**: [Click here for example - Check if Hank says something when clicked](https://levelbuilder-studio.code.org/levels/41265/)  
 
 | Param | Description |
 | --- | --- |
@@ -444,7 +480,7 @@ Checks if the background changed from the previous version. Designed to be used 
 
 **Kind**: global function  
 **Returns**: <code>boolean</code> - true if the background changed from the previous frame  
-**See**: [Check if storytellers change background](https://levelbuilder-studio.code.org/levels/41464/)  
+**See**: [Click here for example - Check if storytellers change background](https://levelbuilder-studio.code.org/levels/41464/)  
 **Example**  
 ```js
 //For second sprite: check that the background changed when we touch the sprite
@@ -488,6 +524,96 @@ addCriteria(function() {
    return checkAtLeastNEvents(1);
  }, "noEvents");
 ```
+<a name="trackSpriteSpeech"></a>
+
+## trackSpriteSpeech(spriteId)
+Updates current sprite speech for given sprite id. Meant to be called every frame, similar to getHelperVars()
+
+**Kind**: global function  
+**See**: [Click here - checking if a sprite speaks with a prompt](https://levelbuilder-studio.code.org/levels/42305/)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| spriteId | <code>number</code> | the id of the sprite to track, usually by passing an index of the spriteIds object |
+
+**Example**  
+```js
+if(World.frameCount == 1) {
+  setFailTime(150);
+  setDelayTime(90);
+  setupPrevious();
+
+  addCriteria(function() {
+    //Check that a sprite started speaking the same frame a prompt was answered
+    return checkPromptUpdatedThisFrame() && checkNewSpriteSpeakThisFrame(spriteIds[0]);
+  }, "cscFunctionsAddSpeachToPrompt");
+}
+getHelperVars();
+trackSpriteSpeech(spriteIds[0]); // <-------------
+check();
+updatePrevSpriteSpeech(spriteIds[0]);
+updatePrevious();
+```
+<a name="updatePrevSpriteSpeech"></a>
+
+## updatePrevSpriteSpeech(spriteId)
+Keeps track of previous frame sprite speech. Meant to be called just before the end of the validation loop, similar to updatePrevious();
+
+**Kind**: global function  
+**See**: [Click here - checking if a sprite speaks with a prompt](https://levelbuilder-studio.code.org/levels/42305/)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| spriteId | <code>number</code> | the id of the sprite to track, usually by passing an index of the spriteIds object |
+
+**Example**  
+```js
+if(World.frameCount == 1) {
+  setFailTime(150);
+  setDelayTime(90);
+  setupPrevious();
+
+  addCriteria(function() {
+    //Check that a sprite started speaking the same frame a prompt was answered
+    return checkPromptUpdatedThisFrame() && checkNewSpriteSpeakThisFrame(spriteIds[0]);
+  }, "cscFunctionsAddSpeachToPrompt");
+}
+getHelperVars();
+trackSpriteSpeech(spriteIds[0]);
+check();
+updatePrevSpriteSpeech(spriteIds[0]); // <-------------
+updatePrevious();
+```
+<a name="checkNewSpriteSpeakThisFrame"></a>
+
+## checkNewSpriteSpeakThisFrame(spriteId)
+Checks if the sprite's speech changed this frame, either because started speaking or because saying something new
+
+**Kind**: global function  
+**See**: [Click here - checking if a sprite speaks with a prompt](https://levelbuilder-studio.code.org/levels/42305/)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| spriteId | <code>number</code> | the id of the sprite to track, usually by passing an index of the spriteIds object |
+
+**Example**  
+```js
+if(World.frameCount == 1) {
+  setFailTime(150);
+  setDelayTime(90);
+  setupPrevious();
+
+  addCriteria(function() {
+    //Check that a sprite started speaking the same frame a prompt was answered
+    return checkPromptUpdatedThisFrame() && checkNewSpriteSpeakThisFrame(spriteIds[0]); // <-------------
+  }, "cscFunctionsAddSpeachToPrompt");
+}
+getHelperVars();
+trackSpriteSpeech(spriteIds[0]);
+check();
+updatePrevSpriteSpeech(spriteIds[0]); 
+updatePrevious();
+```
  # <a name="promptPrintValidation">Prompt & Print Validation</a>
 ## Functions
 
@@ -500,6 +626,12 @@ addCriteria(function() {
    for example, if a level has 3 prompts but they&#39;re all in events, the user needs to activate all 3 events first before we can
    detect the 3 prompts.</p>
 </dd>
+<dt><a href="#checkAllPromptVariablesSet">checkAllPromptVariablesSet()</a> ⇒ <code>boolean</code></dt>
+<dd><p>Checks that all the prompt variables have been set by a student in the level (ie: are not still ???). This function can be called in multiple criteria functions, especially if multiple prompts are used in a level (ie: once when the first prompt is answered, then again when the second prompt is answered).</p>
+</dd>
+<dt><a href="#checkPromptUpdatedThisFrame">checkPromptUpdatedThisFrame()</a> ⇒ <code>boolean</code></dt>
+<dd><p>Checks if a prompt was answered this frame. If the level has a <code>when [X] answered</code> block, this will be true and we can validate if other things happened with the event</p>
+</dd>
 </dl>
 
 <a name="checkAtLeastNPrints"></a>
@@ -511,8 +643,8 @@ Checks if there are at least n things printed using the print block
 **Returns**: <code>boolean</code> - true if at least _n_ print logs are detected  
 **See**
 
-- [Check for prints when run](https://levelbuilder-studio.code.org/levels/41262/)
-- [Check for prints after an event](https://levelbuilder-studio.code.org/levels/41267)
+- [Click here for example - Check for prints when run](https://levelbuilder-studio.code.org/levels/41262/)
+- [Click here for example - Check for prints after an event](https://levelbuilder-studio.code.org/levels/41267)
 
 
 | Param | Type | Description |
@@ -534,7 +666,7 @@ Checks that there's at least N prompts have been answered in the workspace. This
 
 **Kind**: global function  
 **Returns**: <code>boolean</code> - true if at least _n_ prompts are detected  
-**See**: [Check for a prompt after a click event](https://levelbuilder-studio.code.org/levels/41267/)  
+**See**: [Click here for example - Check for a prompt after a click event](https://levelbuilder-studio.code.org/levels/41267/)  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -546,6 +678,36 @@ addCriteria(function() {
    return checkAtLeastNPromptsAnswered(1);
  }, "cscBookcoverNoPromptAnswered");
 ```
+<a name="checkAllPromptVariablesSet"></a>
+
+## checkAllPromptVariablesSet() ⇒ <code>boolean</code>
+Checks that all the prompt variables have been set by a student in the level (ie: are not still ???). This function can be called in multiple criteria functions, especially if multiple prompts are used in a level (ie: once when the first prompt is answered, then again when the second prompt is answered).
+
+**Kind**: global function  
+**Returns**: <code>boolean</code> - true if all prompt variables are not ???; false if any of them are ???  
+**See**: [Click here for example - check the prompt variable changed](https://levelbuilder-studio.code.org/levels/42304/)  
+**Example**  
+```js
+addCriteria(function() {
+   return checkAllPromptVariablesSet();
+ }, "cscFunctionsUpdatePromptVariable");
+```
+<a name="checkPromptUpdatedThisFrame"></a>
+
+## checkPromptUpdatedThisFrame() ⇒ <code>boolean</code>
+Checks if a prompt was answered this frame. If the level has a `when [X] answered` block, this will be true and we can validate if other things happened with the event
+
+**Kind**: global function  
+**Returns**: <code>boolean</code> - true if a prompt was asked or answered this frame; false otherwise  
+**See**: [Click here for example - checking when a prompt has been answered](https://levelbuilder-studio.code.org/levels/42305/)  
+**Example**  
+```js
+addCriteria(function() {
+   //Assumes there's a variable called output.
+   //This will be true if someone answered a prompt and the output variable got updated to not be 0 (assuming it was 0 before)
+   return checkPromptUpdatedThisFrame() && output != 0;
+ }, "");
+```
 # <a name="worldValidation">World Validation</a>
 <a name="checkSetBackground"></a>
 
@@ -554,10 +716,122 @@ Checks if the background was set to something. Designed to be implemented in lev
 
 **Kind**: global function  
 **Returns**: <code>boolean</code> - true if the background exists  
-**See**: [Check background in first level](https://levelbuilder-studio.code.org/levels/41257/)  
+**See**: [Click here for example - Check background in first level](https://levelbuilder-studio.code.org/levels/41257/)  
 **Example**  
 ```js
 addCriteria(function() {
    return checkSetBackground();
  }, "spritelabFeedbackChangeBackgroundColor");
+```
+# <a name="variableFunction">Variable and Function Validation</a>
+## Functions
+
+<dl>
+<dt><a href="#trackStudentVariable">trackStudentVariable(variableName)</a></dt>
+<dd><p>Updates value of a student variable. Meant to be called every frame, similar to getHelperVars()</p>
+</dd>
+<dt><a href="#updateStudentVariable">updateStudentVariable(variableName)</a></dt>
+<dd><p>Keeps track of previous frame variable. Meant to be called just before the end of the validation loop, similar to updatePrevious();</p>
+</dd>
+<dt><a href="#checkStudentVariableChangedThisFrame">checkStudentVariableChangedThisFrame(variableName)</a> ⇒ <code>boolean</code></dt>
+<dd><p>Checks if the variable changed this frame</p>
+</dd>
+</dl>
+
+<a name="trackStudentVariable"></a>
+
+## trackStudentVariable(variableName)
+Updates value of a student variable. Meant to be called every frame, similar to getHelperVars()
+
+**Kind**: global function  
+**See**: [Click here for example level](https://levelbuilder-studio.code.org/levels/42308/)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| variableName | <code>string</code> | the name of the variable we want to track |
+
+**Example**  
+```js
+if(World.frameCount == 1) {
+  setFailTime(250);
+  setDelayTime(150);
+  setupPrevious();
+
+  addCriteria(function() {
+    //Check we clicked the sprite and the output variable changed
+    return checkThisSpriteClickedThisFrame(spriteIds[0]) && checkStudentVariableChangedThisFrame("output");
+  }, "cscFunctionsNoFunctionBlock");
+
+}
+getHelperVars();
+drawHandsOnUnclickedSprites(0);
+trackStudentVariable("output"); // <--------
+check();
+updateStudentVariable("output");
+updatePrevious();
+```
+<a name="updateStudentVariable"></a>
+
+## updateStudentVariable(variableName)
+Keeps track of previous frame variable. Meant to be called just before the end of the validation loop, similar to updatePrevious();
+
+**Kind**: global function  
+**See**: [Click here for example level](https://levelbuilder-studio.code.org/levels/42308/)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| variableName | <code>string</code> | the name of the variable we want to update |
+
+**Example**  
+```js
+if(World.frameCount == 1) {
+  setFailTime(250);
+  setDelayTime(150);
+  setupPrevious();
+
+  addCriteria(function() {
+    //Check we clicked the sprite and the output variable changed
+    return checkThisSpriteClickedThisFrame(spriteIds[0]) && checkStudentVariableChangedThisFrame("output");
+  }, "cscFunctionsNoFunctionBlock");
+
+}
+getHelperVars();
+drawHandsOnUnclickedSprites(0);
+trackStudentVariable("output"); 
+check();
+updateStudentVariable("output"); // <--------
+updatePrevious();
+```
+<a name="checkStudentVariableChangedThisFrame"></a>
+
+## checkStudentVariableChangedThisFrame(variableName) ⇒ <code>boolean</code>
+Checks if the variable changed this frame
+
+**Kind**: global function  
+**Returns**: <code>boolean</code> - true if the variable changed this frame; false if it didn't.  
+**See**: [Click here for example level](https://levelbuilder-studio.code.org/levels/42308/)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| variableName | <code>string</code> | the name of the variable we want to check |
+
+**Example**  
+```js
+if(World.frameCount == 1) {
+  setFailTime(250);
+  setDelayTime(150);
+  setupPrevious();
+
+  addCriteria(function() {
+    //Check we clicked the sprite and the output variable changed
+    return checkThisSpriteClickedThisFrame(spriteIds[0]) && checkStudentVariableChangedThisFrame("output"); // <--------
+  }, "cscFunctionsNoFunctionBlock");
+
+}
+getHelperVars();
+drawHandsOnUnclickedSprites(0);
+trackStudentVariable("output");
+check();
+updateStudentVariable("output");
+updatePrevious();
 ```
