@@ -25,6 +25,10 @@
   - [zCriterionValidationLibrary Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zCriterionValidationLibrary-Documentation)
   - [zFunctionMachine Helper Library Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zFunctionMachine-Helper-Library-Documentation)
   - [zParticlesModule Helper Library Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zParticlesModule-Validation-Documentation)
+  - Advanced Validation: for folks writing new helper functions in the `zCriterionValidationLibrary` helper library
+    - [Video on helper libraries and generating documentation](https://www.kapwing.com/videos/6377b206347e350011e27a80)
+    - [Validation documentation widget](https://validation-library-documentation.glitch.me/)
+    - [View all helper libraries on levelbuilder](https://levelbuilder-studio.code.org/libraries)
 - [**Feedback Strings Overview (read this first)**](https://github.com/code-dot-org/code-dot-org/wiki/Feedback-Strings-Overview)
   - [Feedback Strings Google Sheet](https://docs.google.com/spreadsheets/d/1qnCtzg5lxfyFt7-vuUy_UYMhs-f96wxM6A-Vxj3L8n4/edit) for drafting and updating validation strings
     - [Video on how this works](https://www.loom.com/share/6a0d6c28b5784f77a24a671a5a95c9e2)
