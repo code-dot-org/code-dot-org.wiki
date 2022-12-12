@@ -217,7 +217,7 @@ addCriteria(function() {
    return checkAtLeastNPromptsAnswered(1) && extendFailTime(45);
  }, "cscFunctionsPromptNotAnswered");
 ```
- # <a name="spriteValidation">Sprite Validation</a>
+# <a name="spriteValidation">Sprite Validation</a>
 ## Functions
 
 <dl>
