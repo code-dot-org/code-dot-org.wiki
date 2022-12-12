@@ -1,3 +1,35 @@
+# zCriterionValidationLibrary Functions
+
+To use these functions, **make sure to include the [zCriterionValidationLibrary](https://levelbuilder-studio.code.org/libraries/zCriterionValidationLibrary/) helper library with your level!**
+
+When looking at a function: if there's a **See:** link, then it will take you to a level that uses that function for validation.
+
+- <a href="#validationTemplate">Validation Template</a>
+- <a href="#helperFunctions">Helper Functions</a>
+- <a href="#spriteValidation">Sprite Validation</a>
+- <a href="#eventValidation">Event Validation</a>
+- <a href="#promptPrintValidation">Prompt & Print Validation</a>
+- <a href="#worldValidation">World Validation</a>
+
+# <a name="validationTemplate">Validation Template</a>
+
+Copy-and-paste as the starting validation code for each level that will use this library.
+
+```javascript
+if(World.frameCount == 1) {
+  setFailTime(150);
+  setDelayTime(90);
+  setupPrevious(); 
+  addCriteria(function() {
+    //update to the criteria you want
+    return true;
+  }, "");
+}
+getHelperVars();
+// drawHandsOnUnclickedSprites(); //uncomment on levels where the user needs to click sprites to advance
+check();
+updatePrevious();
+```
 # <a name="helperFunctions">Helper Functions</a>
 ## Functions
 
@@ -857,6 +889,36 @@ updateStudentVariable("output");
 updatePrevious();
 ```
 # <a name="requestedFunctions">Requested Functions</a>
+## Functions
+
+<dl>
+<dt><a href="#checkLastPrintStatementContains">checkLastPrintStatementContains(string)</a> ⇒ <code>boolean</code></dt>
+<dd><p>Checks that the last thing printed by the user contains a given string. For example, if this criterion function was passed the string &quot;example&quot;, then the criterion function would return true if the user printed &quot;this is an example&quot; or &quot;example&quot; but not &quot;examp&quot; or &quot;1234&quot;.</p>
+</dd>
+<dt><a href="#checkInteractiveSpriteMovement">checkInteractiveSpriteMovement()</a> ⇒ <code>boolean</code></dt>
+<dd><p>Checks that a user caused a sprite to move with the arrow keys by detecting arrow keypresses and comparing the position of each sprite between the previous and current frames.</p>
+</dd>
+</dl>
+
+<a name="checkLastPrintStatementContains"></a>
+
+## checkLastPrintStatementContains(string) ⇒ <code>boolean</code>
+Checks that the last thing printed by the user contains a given string. For example, if this criterion function was passed the string "example", then the criterion function would return true if the user printed "this is an example" or "example" but not "examp" or "1234".
+
+**Kind**: global function  
+**Returns**: <code>boolean</code> - true if the statement printed by a print block contains <string>  
+**See**: [Click here for example](https://levelbuilder-studio.code.org/levels/43122)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| string | <code>string</code> | the string to search for in the last print statement |
+
+**Example**  
+```js
+addCriteria(function() {
+   return checkLastPrintStatementContains(example);
+ }, "genericFailure");
+```
 <a name="checkInteractiveSpriteMovement"></a>
 
 ## checkInteractiveSpriteMovement() ⇒ <code>boolean</code>
