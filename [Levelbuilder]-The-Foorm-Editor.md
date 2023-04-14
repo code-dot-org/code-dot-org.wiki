@@ -242,7 +242,7 @@ Here's what an example Form that uses a Library Question looks like:
 "Simple surveys" are a way to easily conduct a survey of your choosing. You can specify the URL suffix where you can direct respondents (eg, studio.code.org/form/your_url_suffix). The process to create and launch a simple survey looks like the following:
 
 - Create a Form on levelbuilder. Instructions for creating a form can be found previously in this document.
-- Pick a URL where your survey should appear: log in with an admin account (ie, your Google SSO @code.org account to studio.code.org (production), and visit this page. You can specify the following options:
+- Pick a URL where your survey should appear: log in with an admin account (ie, your Google SSO @code.org account to studio.code.org (production), and visit [this page](https://studio.code.org/foorm/simple_survey_forms/new). You can specify the following options:
   - Path suffix where survey will appear (required): the base URL for all simple surveys is studio.code.org/form/. You specify what comes after the slash here -- lower case, numbers, and underscores only.
   - Form to appear on page (required): select the Form that you'd like to appear on this page (the Form you created in step #1).
   - Survey identifier (optional): if you are running the same survey in multiple iterations (eg, annually), you can use this field to tag all submissions for a given iteration (eg, iteration2021). Helpful for analysis primarily.
