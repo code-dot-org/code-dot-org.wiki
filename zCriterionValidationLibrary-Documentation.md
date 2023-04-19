@@ -111,7 +111,9 @@ if(World.frameCount == 1) {
   setFailTime(150);
   setDelayTime(90);
   setupPrevious();
+
   // addCriteria functions here
+
 }
 getHelperVars(); //<-----------
 check();
@@ -133,7 +135,9 @@ if(World.frameCount == 1) {
   setFailTime(150);
   setDelayTime(90);
   setupPrevious(); //<-----------
+
   // addCriteria functions here
+
 }
 getHelperVars();
 check();
@@ -151,7 +155,9 @@ if(World.frameCount == 1) {
   setFailTime(150);
   setDelayTime(90);
   setupPrevious();
+
   // addCriteria functions here
+
 }
 getHelperVars();
 check();
@@ -196,6 +202,15 @@ addCriteria(function() {
 </dd>
 <dt><a href="#checkSpriteSpeech">checkSpriteSpeech(spriteId)</a> ⇒ <code>boolean</code></dt>
 <dd><p>Checks if a particular sprite was speaking when the program started running. <em>Not</em> designed to be used in an event.</p>
+</dd>
+<dt><a href="#atLeastOneFromCostumes">atLeastOneFromCostumes(spriteCostumes)</a> ⇒ <code>boolean</code></dt>
+<dd><p>Checks if at least one of the costumes (in an array) is set to a sprite in the scene</p>
+</dd>
+<dt><a href="#exactlyOneFromCostumes">exactlyOneFromCostumes(spriteCostumes)</a> ⇒ <code>boolean</code></dt>
+<dd><p>Checks if there is exactly one of the costumes from the array of costumes (ie: the level expects just one character, but a student added many)</p>
+</dd>
+<dt><a href="#getExactlyOneSpriteIdFromCostumes">getExactlyOneSpriteIdFromCostumes(spriteCostumes)</a> ⇒ <code>number</code></dt>
+<dd><p>Returns the spriteId of a sprite that has the costume in the array. Should be used with exactlyOneFromCostumes() to ensure there is a unique ID returned. If there is no sprite: -1 is returned</p>
 </dd>
 </dl>
 
@@ -277,6 +292,64 @@ addCriteria(function() {
     return checkSpriteSpeech(spriteIds[0]);
   }, "noSpeech");
 ```
+<a name="atLeastOneFromCostumes"></a>
+
+## atLeastOneFromCostumes(spriteCostumes) ⇒ <code>boolean</code>
+Checks if at least one of the costumes (in an array) is set to a sprite in the scene
+
+**Kind**: global function  
+**Returns**: <code>boolean</code> - true if at least one of these costumes is in the scene, false otherwise  
+**See**: [Click here for example - checking for an octopus](https://levelbuilder-studio.code.org/levels/47067/)  
+
+| Param | Description |
+| --- | --- |
+| spriteCostumes | An array of costumes (as strings) to check for |
+
+**Example**  
+```js
+addCriteria(function() {
+    return World.frameCount == 1 && atLeastOneFromCostumes(["octopus_green", "octopus_purple", "octopus_red"]);
+  }, "There is no octopus at the beginning of the scene!");
+```
+<a name="exactlyOneFromCostumes"></a>
+
+## exactlyOneFromCostumes(spriteCostumes) ⇒ <code>boolean</code>
+Checks if there is exactly one of the costumes from the array of costumes (ie: the level expects just one character, but a student added many)
+
+**Kind**: global function  
+**Returns**: <code>boolean</code> - true if exactly one of these costumes is in the scene, false otherwise  
+**See**: [Click here for example - checking for an octopus](https://levelbuilder-studio.code.org/levels/47067/)  
+
+| Param | Description |
+| --- | --- |
+| spriteCostumes | An array of costumes (as strings) to check for |
+
+**Example**  
+```js
+addCriteria(function() {
+    return World.frameCount == 1 && exactlyOneFromCostumes(["octopus_green", "octopus_purple", "octopus_red"]);
+  }, "There are too many octopi in the beginning of this scene!");
+```
+<a name="getExactlyOneSpriteIdFromCostumes"></a>
+
+## getExactlyOneSpriteIdFromCostumes(spriteCostumes) ⇒ <code>number</code>
+Returns the spriteId of a sprite that has the costume in the array. Should be used with exactlyOneFromCostumes() to ensure there is a unique ID returned. If there is no sprite: -1 is returned
+
+**Kind**: global function  
+**Returns**: <code>number</code> - number representing the spriteId; -1 otherwise  
+**See**: [Click here for example - checking for an octopus](https://levelbuilder-studio.code.org/levels/47067/)  
+
+| Param | Description |
+| --- | --- |
+| spriteCostumes | An array of costumes (as strings) to check for |
+
+**Example**  
+```js
+addCriteria(function() {
+    var octopusId = getExactlyOneSpriteIdFromCostumes(["octopus_green", "octopus_purple", "octopus_red"]);
+    return checkSpriteTouchedThisFrame() && checkNewSpriteCostumeThisFrame(octopusId);
+  }, "There was an event, but the octopus sprite didn't change costume!");
+```
  # <a name="eventValidation">Event Validation</a>
 ## Functions
 
@@ -310,6 +383,9 @@ addCriteria(function() {
 </dd>
 <dt><a href="#checkPromptWithEvent">checkPromptWithEvent()</a> ⇒ <code>boolean</code></dt>
 <dd><p>Checks if Checks if a prompt appeared with an event</p>
+</dd>
+<dt><a href="#checkTheseTwoSpriteCostumesTouched">checkTheseTwoSpriteCostumesTouched(costume1, costume2)</a> ⇒ <code>boolean</code></dt>
+<dd><p>Returns whether two specific sprite costumes are touching, such as wanting to check that a certain sprite interacted with a another specific</p>
 </dd>
 <dt><a href="#trackSpriteSpeech">trackSpriteSpeech(spriteId)</a></dt>
 <dd><p>Updates current sprite speech for given sprite id. Meant to be called every frame, similar to getHelperVars()</p>
@@ -460,6 +536,7 @@ Checks if the background changed from the previous version. Designed to be used 
   addCriteria(function() {
     return spriteIds.length >= 3 && checkThisSpriteTouchedThisFrame(spriteIds[1]) && checkNewBackground();
   }, "cscLandmarkBackgroundStoryteller");
+
   //For third sprite: check that the background changed
   addCriteria(function() {
     return spriteIds.length >= 3 && checkThisSpriteTouchedThisFrame(spriteIds[2]) && checkNewBackground();
@@ -496,6 +573,30 @@ addCriteria(function() {
    return checkAtLeastNEvents(1);
  }, "noEvents");
 ```
+<a name="checkTheseTwoSpriteCostumesTouched"></a>
+
+## checkTheseTwoSpriteCostumesTouched(costume1, costume2) ⇒ <code>boolean</code>
+Returns whether two specific sprite costumes are touching, such as wanting to check that a certain sprite interacted with a another specific
+
+**Kind**: global function  
+**Returns**: <code>boolean</code> - Whether or not two sprites with these costumes are touching  
+**See**: [Click here for example - checking for an octopus adapting to its environment](https://levelbuilder-studio.code.org/levels/47067/)  
+
+| Param | Description |
+| --- | --- |
+| costume1 | A string of one costume to check |
+| costume2 | A string of one costume to check |
+
+**Example**  
+```js
+addCriteria(function() {
+    var octopusId = getExactlyOneSpriteIdFromCostumes(["octopus_green", "octopus_purple", "octopus_red"]);
+    return checkSpriteTouchedThisFrame() && checkNewSpriteCostumeThisFrame(octopusId) &&
+      	  (checkTheseTwoSpriteCostumesTouched("octopus_green", "underseadeco_34") || 
+          checkTheseTwoSpriteCostumesTouched("octopus_red", "underseadeco_25") ||
+          checkTheseTwoSpriteCostumesTouched("octopus_purple", "underseadeco_24"));
+  }, "cscAdaptationsMoveOctopusToPlant");
+```
 <a name="trackSpriteSpeech"></a>
 
 ## trackSpriteSpeech(spriteId)
@@ -514,6 +615,7 @@ if(World.frameCount == 1) {
   setFailTime(150);
   setDelayTime(90);
   setupPrevious();
+
   addCriteria(function() {
     //Check that a sprite started speaking the same frame a prompt was answered
     return checkPromptUpdatedThisFrame() && checkNewSpriteSpeakThisFrame(spriteIds[0]);
@@ -543,6 +645,7 @@ if(World.frameCount == 1) {
   setFailTime(150);
   setDelayTime(90);
   setupPrevious();
+
   addCriteria(function() {
     //Check that a sprite started speaking the same frame a prompt was answered
     return checkPromptUpdatedThisFrame() && checkNewSpriteSpeakThisFrame(spriteIds[0]);
@@ -572,6 +675,7 @@ if(World.frameCount == 1) {
   setFailTime(150);
   setDelayTime(90);
   setupPrevious();
+
   addCriteria(function() {
     //Check that a sprite started speaking the same frame a prompt was answered
     return checkPromptUpdatedThisFrame() && checkNewSpriteSpeakThisFrame(spriteIds[0]); // <-------------
@@ -600,12 +704,10 @@ if(World.frameCount == 1) {
   setFailTime(150);
   setDelayTime(90);
   setupPrevious(); 
-
   addCriteria(function() {
     //update to the criteria you want
     return minimumSprites(1) && checkThisSpriteClickedThisFrame(spriteIds[0]) && checkNewSpriteCostumeThisFrame(spriteIds[0]);
   }, "Make sure you change the costume of your sprite!");
-
 }
 getHelperVars();
 trackSpriteCostume(spriteIds[0]); // <-------
@@ -630,12 +732,10 @@ if(World.frameCount == 1) {
   setFailTime(150);
   setDelayTime(90);
   setupPrevious(); 
-
   addCriteria(function() {
     //update to the criteria you want
     return minimumSprites(1) && checkThisSpriteClickedThisFrame(spriteIds[0]) && checkNewSpriteCostumeThisFrame(spriteIds[0]);
   }, "Make sure you change the costume of your sprite!");
-
 }
 getHelperVars();
 trackSpriteCostume(spriteIds[0]); 
@@ -660,12 +760,10 @@ if(World.frameCount == 1) {
   setFailTime(150);
   setDelayTime(90);
   setupPrevious(); 
-
   addCriteria(function() {
     //update to the criteria you want
     return minimumSprites(1) && checkThisSpriteClickedThisFrame(spriteIds[0]) && checkNewSpriteCostumeThisFrame(spriteIds[0]); // <-------
   }, "Make sure you change the costume of your sprite!");
-
 }
 getHelperVars();
 trackSpriteCostume(spriteIds[0]); 
@@ -795,6 +893,15 @@ addCriteria(function() {
 <dt><a href="#checkStudentVariableChangedThisFrame">checkStudentVariableChangedThisFrame(variableName)</a> ⇒ <code>boolean</code></dt>
 <dd><p>Checks if the variable changed this frame</p>
 </dd>
+<dt><a href="#checkLastPrintStatementContains">checkLastPrintStatementContains(string)</a> ⇒ <code>boolean</code></dt>
+<dd><p>Checks that the last thing printed by the user contains a given string. For example, if this criterion function was passed the string &quot;example&quot;, then the criterion function would return true if the user printed &quot;this is an example&quot; or &quot;example&quot; but not &quot;examp&quot;.</p>
+</dd>
+<dt><a href="#checkInteractiveSpriteMovement">checkInteractiveSpriteMovement()</a> ⇒ <code>boolean</code></dt>
+<dd><p>Checks that a user caused a sprite to move with the arrow keys by detecting arrow keypresses and comparing the position of each sprite between the previous and current frames.</p>
+</dd>
+<dt><a href="#checkSpriteMoved">checkSpriteMoved()</a> ⇒ <code>boolean</code></dt>
+<dd><p>Checks that a sprite has been moved from their default position in one given dimension by a given amount.</p>
+</dd>
 </dl>
 
 <a name="trackStudentVariable"></a>
@@ -815,10 +922,12 @@ if(World.frameCount == 1) {
   setFailTime(250);
   setDelayTime(150);
   setupPrevious();
+
   addCriteria(function() {
     //Check we clicked the sprite and the output variable changed
     return checkThisSpriteClickedThisFrame(spriteIds[0]) && checkStudentVariableChangedThisFrame("output");
   }, "cscFunctionsNoFunctionBlock");
+
 }
 getHelperVars();
 drawHandsOnUnclickedSprites(0);
@@ -845,10 +954,12 @@ if(World.frameCount == 1) {
   setFailTime(250);
   setDelayTime(150);
   setupPrevious();
+
   addCriteria(function() {
     //Check we clicked the sprite and the output variable changed
     return checkThisSpriteClickedThisFrame(spriteIds[0]) && checkStudentVariableChangedThisFrame("output");
   }, "cscFunctionsNoFunctionBlock");
+
 }
 getHelperVars();
 drawHandsOnUnclickedSprites(0);
@@ -876,10 +987,12 @@ if(World.frameCount == 1) {
   setFailTime(250);
   setDelayTime(150);
   setupPrevious();
+
   addCriteria(function() {
     //Check we clicked the sprite and the output variable changed
     return checkThisSpriteClickedThisFrame(spriteIds[0]) && checkStudentVariableChangedThisFrame("output"); // <--------
   }, "cscFunctionsNoFunctionBlock");
+
 }
 getHelperVars();
 drawHandsOnUnclickedSprites(0);
@@ -888,22 +1001,10 @@ check();
 updateStudentVariable("output");
 updatePrevious();
 ```
-# <a name="requestedFunctions">Requested Functions</a>
-## Functions
-
-<dl>
-<dt><a href="#checkLastPrintStatementContains">checkLastPrintStatementContains(string)</a> ⇒ <code>boolean</code></dt>
-<dd><p>Checks that the last thing printed by the user contains a given string. For example, if this criterion function was passed the string &quot;example&quot;, then the criterion function would return true if the user printed &quot;this is an example&quot; or &quot;example&quot; but not &quot;examp&quot; or &quot;1234&quot;.</p>
-</dd>
-<dt><a href="#checkInteractiveSpriteMovement">checkInteractiveSpriteMovement()</a> ⇒ <code>boolean</code></dt>
-<dd><p>Checks that a user caused a sprite to move with the arrow keys by detecting arrow keypresses and comparing the position of each sprite between the previous and current frames.</p>
-</dd>
-</dl>
-
 <a name="checkLastPrintStatementContains"></a>
 
 ## checkLastPrintStatementContains(string) ⇒ <code>boolean</code>
-Checks that the last thing printed by the user contains a given string. For example, if this criterion function was passed the string "example", then the criterion function would return true if the user printed "this is an example" or "example" but not "examp" or "1234".
+Checks that the last thing printed by the user contains a given string. For example, if this criterion function was passed the string "example", then the criterion function would return true if the user printed "this is an example" or "example" but not "examp".
 
 **Kind**: global function  
 **Returns**: <code>boolean</code> - true if the statement printed by a print block contains <string>  
@@ -932,4 +1033,29 @@ Checks that a user caused a sprite to move with the arrow keys by detecting arro
 addCriteria(function() {
    return checkInteractiveSpriteMovement()
  }, "genericFailure");
+```
+<a name="checkSpriteMoved"></a>
+
+## checkSpriteMoved() ⇒ <code>boolean</code>
+Checks that a sprite has been moved from their default position in one given dimension by a given amount.
+
+**Kind**: global function  
+**Returns**: <code>boolean</code> - true if the sprite with the given `spriteID` moved an `amount` of pixels in a given `direction`  
+**See**: [Click here for example](https://levelbuilder-studio.code.org/levels/44327?show_callouts=1)  
+**Example**  
+```js
+if (World.frameCount == 1) {
+
+  setFailTime(400); // Frames to wait before failing student
+  setDelayTime(90); // Frames to wait after success before stopping program
+  setupPrevious(); //Defines the validationProps.previous{} object. To use it, call updatePrevious() at the end of this box
+  
+  addCriteria(function() {
+    return spriteIds.length >= 1 && checkSpriteMoved(spriteIds[0], 'x', 30);
+  }, "didntMoveUp");  // include i18n feedback string
+
+}
+getHelperVars();
+check();
+updatePrevious();
 ```
