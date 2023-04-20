@@ -65,6 +65,7 @@ As you're writing validation code, include the feedback string as you write your
 ## <a name="adding">Adding **New** Feedback Strings</a>
 
 **Prerequisite:** You need to have a Github account and you need to be added as a contributor to the code-dot-org Github repository. As of writing this, Jessica K is the person who handles this - you can ping her and ask her to set you up with the same permissions as the other curriculum writers. **Make sure your account has your name in the profile somewhere so engineers know that the account is associated with someone at Code.org**.
+
 - If you end up creating a GitHub account: make sure you enable two-factor authentication for it
 
 Follow these steps to add **new** feedback strings. If you need to update / revise feedback strings: try to keep that separate from adding new ones, and see the next section instead.
