@@ -81,9 +81,11 @@ Check back at this URL in ~2 hours and see if the `continuous-integration` secti
 
 ![image](https://user-images.githubusercontent.com/68714964/200984003-ef5ef15b-aed5-4f76-bd8c-64c77e511bea.png)
 
-Once it's finished and passed: post in #student-learning and ask someone to review and merge your PR
+Once it's finished and passed: post in #student-learning and ask someone to review your PR
 
 ![image](https://user-images.githubusercontent.com/68714964/200971658-1ea3c13a-4561-4a19-a154-dec5aeb33819.png)
+
+Once it's reviewed and the PR has all green checks: **follow up in #student-learning and ask someone to merge the PR**. Only an engineer can merge these changes - otherwise, they'll just sit waiting in a "draft" stage.
 
 Once it's merged, it will get deployed on the following day. You can verify if a feedback string is available to students by using this [Feedback String Preview Widget](https://levelbuilder-studio.code.org/levels/32953)
 
