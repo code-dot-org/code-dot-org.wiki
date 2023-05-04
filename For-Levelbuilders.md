@@ -36,4 +36,11 @@
   - [Part 1: Exporting Validation Strings](https://app.tango.us/app/workflow/Exporting-Validation-Strings-7ea8447733de4291914a17b321856026)
   - [Part 2: Creating the Update Request](https://app.tango.us/app/workflow/Creating-the-Update-Request-7a85991ff25048a2894ca715846bb57f)
   - [Feedback String Previewer Level](https://levelbuilder-studio.code.org/levels/32953)
-
+- **Feedback Strings In-Level Widget**
+  - Getting the Widget
+    - [Download it here](https://www.dropbox.com/s/hdt8enowox9hxvc/feedback-strings-extension.zip?dl=0)
+    - [Steps to Install]()
+  - Using the Widget
+    - [Testing existing feedback strings]()
+    - [Testing new feedback string]()
+    - [Creating feedback strings from Block XML]()
