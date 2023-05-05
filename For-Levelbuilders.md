@@ -38,9 +38,9 @@
   - [Feedback String Previewer Level](https://levelbuilder-studio.code.org/levels/32953)
 - **Feedback Strings In-Level Widget**
   - Getting the Widget
-    - [Download it here](https://www.dropbox.com/s/hdt8enowox9hxvc/feedback-strings-extension.zip?dl=0). This is a Zip file stored on Dropdox - download the .zip file, then unzip it somewhere.
-    - [Steps to Install]()
+    - [Download it here](https://www.dropbox.com/s/hdt8enowox9hxvc/feedback-strings-extension.zip?dl=0). This is a Zip file stored on Dropdox - download the .zip file, then unzip it somewhere. See view below for steps.
+    - [Steps to Install](https://www.kapwing.com/videos/64544c348821f901ffd6d224)
   - Using the Widget
-    - [Testing existing feedback strings]()
-    - [Testing new feedback string]()
-    - [Creating feedback strings from Block XML]()
+    - [Testing existing feedback strings](https://www.kapwing.com/videos/645444a3da54380018604b83)
+    - [Testing new feedback string](https://www.kapwing.com/videos/645448574a111c025a735abe)
+    - [Creating feedback strings from Block XML](https://www.kapwing.com/videos/64544a3fc9ed400251fb1eed)
