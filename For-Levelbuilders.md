@@ -46,6 +46,6 @@
     - [Creating feedback strings from Block XML](https://www.kapwing.com/videos/64544a3fc9ed400251fb1eed)
     - [(Advanced) From Widget to Spreadsheet to PR](https://www.kapwing.com/videos/646fd55fcb6ff50011e824d6)
 - Levelbuilder UI Extension
-  - [Download Link](https://www.dropbox.com/sh/h4i881yyhzk3f8c/AADD8AvvfC_eckhNWIuPs5IVa?dl=0). **Choose Levelbuilder UI Extensions**
+  - [Download Link](https://www.dropbox.com/sh/h4i881yyhzk3f8c/AADD8AvvfC_eckhNWIuPs5IVa?dl=0). Download the **Levelbuilder UI Extension**, not the other extensions in this folder.
   - [Explanation Video](https://www.kapwing.com/videos/6462babab2f518001173e777)
 
