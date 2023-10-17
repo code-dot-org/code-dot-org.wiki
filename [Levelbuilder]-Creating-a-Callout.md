@@ -10,8 +10,8 @@ Callouts can be triggered by events, or when the level loads. They can be used a
   - [Adding a new callout to the toolbox](#adding-a-new-callout-to-the-toolbox)
   - [Adding a new callout to the workspace](adding-a-new-callout-to-the-workspace)
 - [Callouts for older versions of Sprite Lab](#callouts-for-older-versions-of-sprite-lab)
-- [Callouts for blocks in the toolbox (Droplet - Game Lab / App Lab)[#callouts-for-blocks-in-the-toolbox-droplet---game-lab--app-lab]
-- [Callouts for code in the workspace (Droplet - Game Lab / App Lab)[#callouts-for-code-in-the-workspace-droplet---game-lab--app-lab]
+- [Callouts for blocks in the toolbox (Droplet - Game Lab / App Lab)](#callouts-for-blocks-in-the-toolbox-droplet---game-lab--app-lab)
+- [Callouts for code in the workspace (Droplet - Game Lab / App Lab)](#callouts-for-code-in-the-workspace-droplet---game-lab--app-lab)
 - [Examples of Callouts (Droplet)](#examples-of-completed-callouts-droplet---game-lab--app-lab)
 - [Templates for Callouts (Droplet)](#template-for-callouts-in-code-area-droplet---game-lab--app-lab)
 
