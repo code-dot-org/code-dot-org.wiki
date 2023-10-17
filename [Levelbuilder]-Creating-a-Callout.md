@@ -8,7 +8,7 @@ Callouts can be triggered by events, or when the level loads. They can be used a
 
 - [Callouts for Dance Party (and other updated Blockly labs)](#callouts-for-dance-party-and-other-updated-blockly-labs)
   - [Adding a new callout to the toolbox](#adding-a-new-callout-to-the-toolbox)
-  - [Adding a new callout to the workspace](adding-a-new-callout-to-the-workspace)
+  - [Adding a new callout to the workspace](#adding-a-new-callout-to-the-workspace)
 - [Callouts for older versions of Sprite Lab](#callouts-for-older-versions-of-sprite-lab)
 - [Callouts for blocks in the toolbox (Droplet - Game Lab / App Lab)](#callouts-for-blocks-in-the-toolbox-droplet---game-lab--app-lab)
 - [Callouts for code in the workspace (Droplet - Game Lab / App Lab)](#callouts-for-code-in-the-workspace-droplet---game-lab--app-lab)
