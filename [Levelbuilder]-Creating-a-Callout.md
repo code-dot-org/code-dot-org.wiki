@@ -9,7 +9,7 @@ Callouts can be triggered by events, or when the level loads. They can be used a
 - [Callouts for Dance Party (and other updated Blockly labs)](#callouts-for-dance-party-and-other-updated-blockly-labs)
   - [Adding a new callout to the toolbox](#adding-a-new-callout-to-the-toolbox)
   - [Adding a new callout to the workspace](#adding-a-new-callout-to-the-workspace)
-- [Callouts for older versions of Sprite Lab](#callouts-for-older-versions-of-sprite-lab)
+- [Callouts for older versions of Blockly](#callouts-for-older-versions-of-blockly)
 - [Callouts for blocks in the toolbox (Droplet - Game Lab / App Lab)](#callouts-for-blocks-in-the-toolbox-droplet---game-lab--app-lab)
 - [Callouts for code in the workspace (Droplet - Game Lab / App Lab)](#callouts-for-code-in-the-workspace-droplet---game-lab--app-lab)
 - [Examples of Callouts (Droplet)](#examples-of-completed-callouts-droplet---game-lab--app-lab)
@@ -78,9 +78,9 @@ Follow the same steps as above BUT in the Element ID field only include the elem
 
 ![image](https://github.com/code-dot-org/code-dot-org/assets/68714964/09f93714-2d56-4a3f-a347-21bf29ef04cd)
 
-## Callouts for older versions of Sprite Lab
+## Callouts for older versions of Blockly
 
-Older versions of Sprite Lab have a different CSS class for the toolbox, so if you look at older levels, you may see a different class used instead of `.blocklyFlyout`. You can always tell which version to use by using the Inspector tricl and identifying the class of the SVG element that contains the toolbox.
+Older versions of Blockly have a different CSS class for the toolbox, so if you look at older levels, you may see a different class used instead of `.blocklyFlyout`. You can always tell which version to use by using the Inspector tricl and identifying the class of the SVG element that contains the toolbox.
 
 ## Callouts for Blocks in the Toolbox (Droplet - Game Lab / App Lab)
 ![image](https://user-images.githubusercontent.com/14324873/45654918-9e61c800-ba92-11e8-9990-b8ac613549a5.png)
