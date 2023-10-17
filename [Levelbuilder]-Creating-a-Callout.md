@@ -4,9 +4,74 @@ A callout is a pop-up that points to a specific area on the screen. These are us
 
 Callouts can be triggered by events, or when the level loads. They can be used anywhere there's a reliable CSS reference, but there's typically two different places where callouts occur: on blocks in the toolbox, and code in the workspace.
 
-### Note: These instructions work in App Lab and Game Lab - there may be issues with Sprite Lab. [See this Slack thread for more details](https://codedotorg.slack.com/archives/C1B3PNDL7/p1636994378061500)
+## Callouts for Dance Party (and other updated Blockly labs)
 
-## Callouts for Blocks in the Toolbox
+### Adding a new callout to the TOOLBOX
+
+**Step 1: Identifying the block you want to add the callout to**
+
+I want to add a callout to the toolbox in this level in Dance Party. I want the call out to appear under the first `make a new cat at center` block in the toolbox. 
+
+![image](https://github.com/code-dot-org/code-dot-org/assets/68714964/a00d3f6b-6649-42d6-81a1-e29045cda00b)
+
+Open the Developers Tools and find the Inspector tool.
+
+![image](https://github.com/code-dot-org/code-dot-org/assets/68714964/d926d42a-7d6e-4ce6-8d17-a7f35ff3040f)
+
+Then click on the block you want to attach the callout to. In this case we want to add it to a specific block that exists in the Toolbox.
+
+![image](https://github.com/code-dot-org/code-dot-org/assets/68714964/0bd50e2e-5f71-4383-83e2-1228065009a3)
+
+When you select the block, find the HTML tag in the inspect that has a `data-id` tag. In the screenshot above, it has `data-id="1"`.
+
+Since we're attaching a callout to a block within the toolbox (and not, for example, in the workspace), we also want to identify the `class` of the element that contains the toolbox blocks on the left side. In this case, it's `blocklyFlyout`:
+
+![image](https://github.com/code-dot-org/code-dot-org/assets/68714964/1451fe97-5baa-4853-b5cf-7c20d3a85168)
+
+This means the element we want to attach a callout to can be found using the CSS identifier `.blocklyFlyout [data-id="1"]`. In other words: look inside the element with a class of `blocklyFlyout` for the element with a data-id of "1". **Remember this for later!**
+
+**Step 2: Creating the Callout in the Levelbuilder Editor**
+
+I have to go to the levelbuilder edit page and find the callout section and click Add a Callout
+
+![image](https://github.com/code-dot-org/code-dot-org/assets/68714964/032b1671-51ce-4038-8fa1-8db801dd6024)
+
+This will expand the screen with boxes to type into
+
+![image](https://github.com/code-dot-org/code-dot-org/assets/68714964/a05e13eb-e04c-445d-940d-6982e1d608da)
+
+Fill out the fields you'll need. This can be confusing at first, here's what everything does:
+- **ElementID**: This is the ID for the block itself. **This is what we identified earlier!** It will usually look like this:
+  - .blocklyFlyout [data-id="element ID name or number after data-id"]
+  - Examples:
+    - .blocklyFlyout [data-id="1"]
+    - .blocklyFlyout [data-id=";H],)@7Aw*-dzna)%X;Z"]
+
+- **Localization Key**: Provide a unique value here. These keys are used for reference when the callout is being translated. If you reuse a key then it would reference the original translation.
+- **Callout text**: This is the text you want to appear in the callout.
+- **Qtip on Callout**: Dropdown with options that refer to where the tip of the callout should be positioned (e.g. "top left" would put the tip on the top left of the callout)
+- **Qtip Points to**: Refers to the position of the element the callout should point to (e.g. "bottom right" would make the callout point to the bottom right of the block)
+- **Show When**: Put the name of the link you'd want to use for trigger the callout here. It can be whatever you want it to be, but no spaces - use dashes or underscores instead. You'll reference it later in the instructions.
+- **X and Y Dist**: Use these textboxes to move the callout by different pixel values.
+- **Classes**: These are CSS classes that style the tooltip. The main one used is no-tip, which gets rid of the qtip.
+- **Reappear**: Checking this box allows the callout to appear again when a user clicks on the link in the instructions or every time they visit the level
+- **Palette Category**: The name of the palette category you want this callout to appear in.
+
+You'll see a JSON output when you finish filling these fields in. Don't worry about that, you don't have to touch it. Here's a completed callout form for blocks in the workspace:
+
+![image](https://github.com/code-dot-org/code-dot-org/assets/68714964/9eaadbb9-efdc-4074-9af6-6a079b9bfd18)
+
+### Adding a new callout to the WORKSPACE
+
+Follow the same steps as above BUT in the Element ID field only include the element ID (not .blocklyFlyout which is the class representing the toolbox). For example:  `[data-id="*6NOt^DsApsRC-pPZKBQ"]`.
+
+![image](https://github.com/code-dot-org/code-dot-org/assets/68714964/09f93714-2d56-4a3f-a347-21bf29ef04cd)
+
+## Callouts for older versions of Sprite Lab
+
+Older versions of Sprite Lab have a different CSS class for the toolbox, so if you look at older levels, you may see a different class used instead of `.blocklyFlyout`. You can always tell which version to use by using the Inspector tricl and identifying the class of the SVG element that contains the toolbox.
+
+## Callouts for Blocks in the Toolbox (Droplet - Game Lab / App Lab)
 ![image](https://user-images.githubusercontent.com/14324873/45654918-9e61c800-ba92-11e8-9990-b8ac613549a5.png)
 
 ***
@@ -80,7 +145,7 @@ Congrats, you've created a callout for blocks in the toolbox!
 ***
 
 
-## Callouts for Code in the Workspace
+## Callouts for Code in the Workspace (Droplet - Game Lab / App Lab)
 
 
 ![image](https://user-images.githubusercontent.com/14324873/45655553-b8e97080-ba95-11e8-9b7b-5bfbbc7b1ef7.png)
@@ -160,7 +225,7 @@ This step is tricky - here's a before-and-after of how this change could look (t
 
 Congrats, you've created a callout that points to code in the workspace!
 
-## Examples of Completed Callouts
+## Examples of Completed Callouts (Droplet - Game Lab / App Lab)
 
 ```
 [
@@ -225,7 +290,7 @@ Congrats, you've created a callout that points to code in the workspace!
 - Inside the if-statement: Have the buzzer make a noise to let the user know they're reached their goal
 ```
 
-## Template for Callouts in Code Area
+## Template for Callouts in Code Area (Droplet - Game Lab / App Lab)
 
 You still need to press the "Add Callout" button, but then you can copy-and-paste this into the JSON blob and edit it directly
 
