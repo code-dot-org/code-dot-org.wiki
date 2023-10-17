@@ -4,6 +4,17 @@ A callout is a pop-up that points to a specific area on the screen. These are us
 
 Callouts can be triggered by events, or when the level loads. They can be used anywhere there's a reliable CSS reference, but there's typically two different places where callouts occur: on blocks in the toolbox, and code in the workspace.
 
+**Table of Contents**
+
+- [Callouts for Dance Party (and other updated Blockly labs)](#callouts-for-dance-party-and-other-updated-blockly-labs)
+  - [Adding a new callout to the toolbox](#adding-a-new-callout-to-the-toolbox)
+  - [Adding a new callout to the workspace](adding-a-new-callout-to-the-workspace)
+- [Callouts for older versions of Sprite Lab](#callouts-for-older-versions-of-sprite-lab)
+- [Callouts for blocks in the toolbox (Droplet - Game Lab / App Lab)[#callouts-for-blocks-in-the-toolbox-droplet---game-lab--app-lab]
+- [Callouts for code in the workspace (Droplet - Game Lab / App Lab)[#callouts-for-code-in-the-workspace-droplet---game-lab--app-lab]
+- [Examples of Callouts (Droplet)](#examples-of-completed-callouts-droplet---game-lab--app-lab)
+- [Templates for Callouts (Droplet)](#template-for-callouts-in-code-area-droplet---game-lab--app-lab)
+
 ## Callouts for Dance Party (and other updated Blockly labs)
 
 ### Adding a new callout to the TOOLBOX
