@@ -33,7 +33,22 @@ Then click on the block you want to attach the callout to. In this case we want 
 
 ![image](https://github.com/code-dot-org/code-dot-org/assets/68714964/0bd50e2e-5f71-4383-83e2-1228065009a3)
 
-When you select the block, find the HTML tag in the inspect that has a `data-id` tag. In the screenshot above, it has `data-id="1"`.
+When you select the block, find the HTML tag in the inspect that has a `data-id` tag. In the screenshot above, it has `data-id="1"`. Sometimes the data-id is a simple number, like “data-id = 1”, or sometimes it is a long strong of random numbers and letters generated automatically.
+
+----
+
+**(Optional): How to manually set a block id if one isn't there or a really weird long id was automatically generated**
+
+If the block in question already has a short clear data-id (such as “1”), go onto the next step. If it doesn’t have a data-id or has a long string of letters and numbers, you can do the following to create a simpler data-id:
+- Go to the level edit page.
+- Expand the Toolbox or Start blocks section and find the block XML for the block you want to add a callout to.
+- Edit the `<block>` tag to add an id property. Ensure that the id isn’t used by any other toolbox or start block. The id can be letters and/or numbers. 
+
+![image](https://github.com/code-dot-org/code-dot-org/assets/68714964/18d86f91-8262-4a39-b139-3b20d4e1695f)
+
+**Important:** When editing the block XML, you are setting the id property. And then, when the level loads, it becomes a data-id property. These are essentially the same thing, but the name changes depending on where you view or edit them. In levelbuilder: use id. When inspecting the webpage and making the actual callout (see below): use data-id.
+
+----
 
 Since we're attaching a callout to a block within the toolbox (and not, for example, in the workspace), we also want to identify the `class` of the element that contains the toolbox blocks on the left side. In this case, it's `blocklyFlyout`:
 
@@ -52,11 +67,12 @@ This will expand the screen with boxes to type into
 ![image](https://github.com/code-dot-org/code-dot-org/assets/68714964/a05e13eb-e04c-445d-940d-6982e1d608da)
 
 Fill out the fields you'll need. This can be confusing at first, here's what everything does:
-- **ElementID**: This is the ID for the block itself. **This is what we identified earlier!** It will usually look like this:
+- **ElementID**: This is the ID for the block itself. **This is what we identified earlier!** For adding a callout to a block in the toolbox, always use the **.blocklyFlyout** class in front of the [data-id]. It will usually look like this:
   - .blocklyFlyout [data-id="element ID name or number after data-id"]
   - Examples:
     - .blocklyFlyout [data-id="1"]
     - .blocklyFlyout [data-id=";H],)@7Aw*-dzna)%X;Z"]
+      - Note: This type of ID gets generated automatically when an ID isn't manually set by the levelbuilder. You can follow the optional steps above to manually set an easier-to-read id instead of using a weird one like this.
 
 - **Localization Key**: Provide a unique value here. These keys are used for reference when the callout is being translated. If you reuse a key then it would reference the original translation.
 - **Callout text**: This is the text you want to appear in the callout.
@@ -74,9 +90,12 @@ You'll see a JSON output when you finish filling these fields in. Don't worry ab
 
 ### Adding a new callout to the WORKSPACE
 
-Follow the same steps as above BUT in the Element ID field only include the element ID (not .blocklyFlyout which is the class representing the toolbox). For example:  `[data-id="*6NOt^DsApsRC-pPZKBQ"]`.
+Follow the same steps as above BUT in the Element ID field replace .blocklyFlyout with .blocklySvg. For example:  
 
-![image](https://github.com/code-dot-org/code-dot-org/assets/68714964/09f93714-2d56-4a3f-a347-21bf29ef04cd)
+`.blocklySvg [data-id="1"]`.
+
+![image](https://github.com/code-dot-org/code-dot-org/assets/68714964/37f39eee-1fd5-4c09-8c24-4170aa395348)
+
 
 ## Callouts for older versions of Blockly
 
