@@ -46,7 +46,7 @@ If the block in question already has a short clear data-id (such as “1”), go
 
 ![image](https://github.com/code-dot-org/code-dot-org/assets/68714964/18d86f91-8262-4a39-b139-3b20d4e1695f)
 
-**Important:** When editing the block XML, you are setting the id property. And then, when the level loads, it becomes a data-id property. These are essentially the same thing, but the name changes depending on where you view or edit them. In levelbuilder: use id. When inspecting the webpage and making the actual callout (see below): use data-id.
+**Important:** When editing the block XML, you are setting the id property. And then, when the level loads, it becomes a data-id property. These are essentially the same thing, but the name changes depending on where you view or edit them. In the block XML editor: use id. When inspecting the webpage and making the actual callout (see below): use data-id.
 
 ----
 
