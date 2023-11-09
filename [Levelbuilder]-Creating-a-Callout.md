@@ -33,7 +33,7 @@ Then click on the block you want to attach the callout to. In this case we want 
 
 ![image](https://github.com/code-dot-org/code-dot-org/assets/68714964/0bd50e2e-5f71-4383-83e2-1228065009a3)
 
-When you select the block, find the HTML tag in the inspect that has a `data-id` tag. In the screenshot above, it has `data-id="1"`. Sometimes the data-id is a simple number, like “data-id = 1”, or sometimes it is a long strong of random numbers and letters generated automatically.
+When you select the block, find the HTML tag in the inspect that has a `data-id` tag. In the screenshot above, it has `data-id="1"`. Sometimes the data-id is a simple number, like “data-id = 1”, or sometimes it is a long string of random numbers and letters generated automatically.
 
 ----
 
