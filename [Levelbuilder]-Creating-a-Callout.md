@@ -247,6 +247,8 @@ This step is tricky - here's a before-and-after of how this change could look (t
    },
 ```
 
+**Note:** If you make any changes to the fields above the code area after entering the `codeString` the value will be erased and you will need to replicate the steps above.
+
 4. Update the markdown instructions to include a link that triggers the callout. Format (replace the stuff in red):
 
 ```[<link text>](#triggercallout=<"show when" field>)```
