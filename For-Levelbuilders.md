@@ -48,4 +48,4 @@
 - Levelbuilder UI Extension
   - [Download Link](https://www.dropbox.com/sh/h4i881yyhzk3f8c/AADD8AvvfC_eckhNWIuPs5IVa?dl=0). Download the **Levelbuilder UI Extension**, not the other extensions in this folder.
   - [Explanation Video](https://www.kapwing.com/videos/6462babab2f518001173e777)
-
+- [Updating the Publish State of Scripts or Courses](https://github.com/code-dot-org/code-dot-org/wiki/Updating-Publish-State-of-Scripts-or-Courses)
