@@ -325,6 +325,15 @@ Because of this: the best way to figure out what kind of inputs you want is to l
   }
 ```
 
+**Variable Name Picker:** 
+
+```javascript
+  {
+        "name": "VAR",
+        "customInput": "variableNamePicker"
+      }
+```
+
 **Costume Picker**: 
 ![image](https://user-images.githubusercontent.com/68714964/201504217-5af1409b-1f2d-4b8f-a5db-22b2a5e2f508.png)
 
