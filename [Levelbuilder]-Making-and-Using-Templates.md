@@ -28,6 +28,8 @@ This isn’t required, it’s just a standard naming convention
 
 3.  Edit the toolbox and starter code to your liking and save it. Remember the name of it, you'll use it later.
 
+-   **AppLab:** If you want to include a dataset with this level, you'll need to set that here on the template level.
+
 
 Using a Template
 ----------------
