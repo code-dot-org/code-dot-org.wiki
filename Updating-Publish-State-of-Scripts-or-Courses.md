@@ -7,11 +7,16 @@ For example, all these are correct:
 - csd4-2023
 - csd3-2023
 - coursed-2023
-coursee-2023
+- coursee-2023
 - self-paced-pl-csd-unit2-2-2023
 - self-paced-pl-csd-unit2-2-2023
 
 **Please avoid adding anything after the year. This will make your data easier to pull and interpret. Thanks!!**
+
+Note: for Self-Paced PL scripts, here are examples of naming conventions that are good to follow:
+
+![image](https://github.com/code-dot-org/code-dot-org/assets/68714964/406aa15c-9d41-47f3-9974-f03b60170111)
+
 
 ## Script States
 
