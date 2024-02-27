@@ -1,3 +1,20 @@
+## Script Naming
+
+**From Natalia:**
+
+Hi, this is a friendly reminder to name your scripts with the year at the end, hyphened after the number of the unit. This way we have a consistent method to identify the same scripts and units over time.
+For example, all these are correct:
+- csd4-2023
+- csd3-2023
+- coursed-2023
+coursee-2023
+- self-paced-pl-csd-unit2-2-2023
+- self-paced-pl-csd-unit2-2-2023
+
+**Please avoid adding anything after the year. This will make your data easier to pull and interpret. Thanks!!**
+
+## Script States
+
 | **State** | **Description** |
 | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **In-Development** | <p><strong>Why?</strong> Used for creating and iterating on new content. The unit is in “draft” and designed primarily for internal eyes.</p><p><strong>Visibility?</strong> Only levelbuilders can see this course. </p><p><strong>Curriculum Catalog?</strong> No - does not appear in Curriculum Catalog</p><p><strong>Editing?</strong> Levels and lessons can be added/moved/deleted freely</p><p><strong>Possible Next States:</strong> Any of the ones below</p>                                                                                                                                                                                                                                   |
