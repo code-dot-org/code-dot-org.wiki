@@ -19,7 +19,7 @@
 - [Predict / Project Levels](https://github.com/code-dot-org/code-dot-org/wiki/Making-Predict----Project-Levels-in-Levelbuilder)
 - Sprite Lab
   - [Mike Harvey's Sprite Lab Google Site](https://sites.google.com/code.org/spritelab/home/getting-started)
-  - [Animation JSON Widget](https://animation-json-widget.glitch.me/)
+  - [Animation JSON Widget](https://code-org-apps.vercel.app/animation-json-widget/index.html)
     - [Video on how this works](https://www.loom.com/share/11c722a0f6ab40e18b046dd98dddc681)
   - [Block Pool Overview](https://github.com/code-dot-org/code-dot-org/wiki/Sprite-Lab-Block-Pools-Overview)
 - [**Sprite Lab Validation Overview (read this first)**](https://github.com/code-dot-org/code-dot-org/wiki/SpriteLab-Validation-Overview)
@@ -28,7 +28,7 @@
   - [zParticlesModule Helper Library Documentation](https://github.com/code-dot-org/code-dot-org/wiki/zParticlesModule-Validation-Documentation)
   - Advanced Validation: for folks writing new helper functions in the `zCriterionValidationLibrary` helper library
     - [Video on helper libraries and generating documentation](https://www.kapwing.com/videos/6377b206347e350011e27a80)
-    - [Validation documentation widget](https://validation-library-documentation.glitch.me/)
+    - Validation documentation widget (Dan needs to recreate)
     - [View all helper libraries on levelbuilder](https://levelbuilder-studio.code.org/libraries)
 - [**Feedback Strings Overview (read this first)**](https://github.com/code-dot-org/code-dot-org/wiki/Feedback-Strings-Overview)
   - [Feedback Strings Google Sheet](https://docs.google.com/spreadsheets/d/1qnCtzg5lxfyFt7-vuUy_UYMhs-f96wxM6A-Vxj3L8n4/edit) for drafting and updating validation strings
@@ -38,14 +38,10 @@
   - [Feedback String Previewer Level](https://levelbuilder-studio.code.org/levels/32953)
 - **Feedback Strings In-Level Widget**
   - Getting the Widget
-    - [Download it here](https://www.dropbox.com/s/hdt8enowox9hxvc/feedback-strings-extension.zip?dl=0). This is a Zip file stored on Dropdox - download the .zip file, then unzip it somewhere. See view below for steps.
-    - [Steps to Install](https://www.kapwing.com/videos/64544c348821f901ffd6d224)
+    - [Download it here](https://code-org-apps.vercel.app/spritelab-feedback-strings/spritelab-feedback-strings.user.js). This tool requires using the Tapermonkey extension and importing this file as a new userscript. Then you can run it by right-clicking on the appropriate page and running the script.
   - Using the Widget
     - [Testing existing feedback strings](https://www.kapwing.com/videos/645444a3da54380018604b83)
     - [Testing new feedback string](https://www.kapwing.com/videos/645448574a111c025a735abe)
     - [Creating feedback strings from Block XML](https://www.kapwing.com/videos/64544a3fc9ed400251fb1eed)
     - [(Advanced) From Widget to Spreadsheet to PR](https://www.kapwing.com/videos/646fd55fcb6ff50011e824d6)
-- Levelbuilder UI Extension
-  - [Download Link](https://www.dropbox.com/sh/h4i881yyhzk3f8c/AADD8AvvfC_eckhNWIuPs5IVa?dl=0). Download the **Levelbuilder UI Extension**, not the other extensions in this folder.
-  - [Explanation Video](https://www.kapwing.com/videos/6462babab2f518001173e777)
 - [Updating the Publish State of Scripts or Courses](https://github.com/code-dot-org/code-dot-org/wiki/Updating-Publish-State-of-Scripts-or-Courses)
