@@ -26,3 +26,7 @@
 ## Important Links
 - [https://video-examples.vercel.app/](https://video-examples.vercel.app/)
 - [https://aistudio.google.com/](https://aistudio.google.com/)
+
+## Base64 Tools
+- [Image to base64](https://base64.guru/converter/encode/image)
+- [Audio to base64](https://base64.guru/converter/encode/audio)
