@@ -45,3 +45,4 @@
     - [Creating feedback strings from Block XML](https://www.kapwing.com/videos/64544a3fc9ed400251fb1eed)
     - [(Advanced) From Widget to Spreadsheet to PR](https://www.kapwing.com/videos/646fd55fcb6ff50011e824d6)
 - [Updating the Publish State of Scripts or Courses](https://github.com/code-dot-org/code-dot-org/wiki/Updating-Publish-State-of-Scripts-or-Courses)
+- [JSON Videos](https://github.com/code-dot-org/code-dot-org/wiki/JSON-Videos)
