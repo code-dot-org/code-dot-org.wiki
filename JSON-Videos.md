@@ -24,5 +24,5 @@
 ```
 
 ## Important Links
-[https://video-examples.vercel.app/](https://video-examples.vercel.app/)
-[https://aistudio.google.com/](https://aistudio.google.com/)
+- [https://video-examples.vercel.app/](https://video-examples.vercel.app/)
+- [https://aistudio.google.com/](https://aistudio.google.com/)
