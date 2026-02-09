@@ -6,17 +6,20 @@
         {
             "html": "<html><body></body></html>",
             "speech": "",
-            "duration": "auto"
+            "duration": "auto",
+            "comment": "Scene 1"
         },
 		{
             "html": "<html><body></body></html>",
             "speech": "",
-            "duration": "auto"
+            "duration": "auto",
+            "comment": "Scene 2"
         },
 		{
             "html": "<html><body></body></html>",
             "speech": "",
-            "duration": "auto"
+            "duration": "auto",
+            "comment": "Scene 3"
         }
     ],
     "audio": "data:audio/mpeg;base64,"
