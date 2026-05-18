@@ -42,8 +42,17 @@
 - [Building JSON videos with Claude](https://github.com/dancodedotorg/json-video-generation-claude)
 - [Repo for Google ADK files](https://github.com/dancodedotorg/json-videos-agent-v2/)
 
-## Overview Video (for Claude skill, but high-level applies to Google Cloud as well)
+## Overview Videos
+
+Start with this one for Claude:
 
 https://github.com/user-attachments/assets/a3e35b12-a353-4a96-bd6c-da77cf0e0de7
+
+Then this one for Google ADK on Cloud Run:
+
+https://github.com/user-attachments/assets/d62ee377-5e11-480a-9a07-60630edbdbdd
+
+
+
 
 
