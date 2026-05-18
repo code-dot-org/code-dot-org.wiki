@@ -27,21 +27,22 @@
 ```
 
 ## Prototyping Links
-- [https://video-examples.vercel.app/](https://video-examples.vercel.app/)
 - [https://aistudio.google.com/](https://aistudio.google.com/)
 
-## Base64 Tools
-- [Image to base64](https://base64.guru/converter/encode/image)
-- [Audio to base64](https://base64.guru/converter/encode/audio)
+## Make a video in Google Cloud
+- [video-agent hosted on Google Cloud](https://video-agent-631856927933.us-central1.run.app/dev-ui/?app=backend).
+  - May take a second to start-up
+  - Anyone with an @code.org address can access
+  - Uses real tokens! Be careful!
 
-## Overview Videos
+## Watch Your Videos
+- [Ed's JSON Video Player](https://edcodedotorg.github.io/json-video-player/)
 
-- If all you're curious about is "what kinds of videos are folks making? What's the cool stuff?", then here's an [overview of just the videos themselves](https://www.loom.com/share/24ef73e6bc5242498451e68a8be98b95) that we've been able to produce in this system. Key links in the video:
-  - https://video-examples.vercel.app/
-- If you are further intrigued about the underlying structure and wondering "wait - so what are these videos themselves? They're just text somehow? How does that work?", then [this overview of the json-video format is for you](https://www.loom.com/share/0686e56f03a6437aa614c3d132e1516a). It also includes tips on how to start making some proof of concept videos on your own using AI, but stops short of the more scalable tool I use. Key links:
-  - https://github.com/code-dot-org/code-dot-org/wiki/JSON-Videos
-  - https://video-examples.vercel.app/
-  - https://aistudio.google.com/
-- And then if you think you'll have a project with these videos soon or wanna see the neat thing Dan uses to make videos that was previewed in the first video: [this overview of the Video Agent Pipeline is for you](https://www.loom.com/share/6b7e906cc6974b9fb11a0ab3d84b894e).
-  - https://github.com/dancodedotorg/json-video-agent/
-  - https://json-video-service-631856927933.us-central1.run.app/dev-ui/?app=json_video_agent (will only work for a few people due to access controls)
+## Documentation & Repos
+- [Building JSON videos with Claude](https://github.com/dancodedotorg/json-video-generation-claude)
+- [Repo for Google ADK files](https://github.com/dancodedotorg/json-videos-agent-v2/)
+
+## Overview Video (for Claude skill, but high-level applies to Google Cloud as well)
+
+
+
