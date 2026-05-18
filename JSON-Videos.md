@@ -44,5 +44,6 @@
 
 ## Overview Video (for Claude skill, but high-level applies to Google Cloud as well)
 
+https://github.com/user-attachments/assets/a3e35b12-a353-4a96-bd6c-da77cf0e0de7
 
 
